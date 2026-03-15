@@ -1,0 +1,54 @@
+filters:
+  and:
+    - file.hasTag("atleta")
+    - file.inFolder("02-ACTORES")
+formulas:
+  age: if(dateOfBirth, (today() - date(dateOfBirth)).years, "")
+  displayName: if(fullName, fullName, username)
+  location: if(city && country, city + ", " + country, if(city, city, if(country, country, "")))
+properties:
+  id:
+    displayName: ID
+  email:
+    displayName: Email
+  phone:
+    displayName: Teléfono
+  fullName:
+    displayName: Nombre
+  username:
+    displayName: Usuario
+  dateOfBirth:
+    displayName: Nacimiento
+  formula.age:
+    displayName: Edad
+  bio:
+    displayName: Biografía
+  avatarUrl:
+    displayName: Avatar
+  city:
+    displayName: Ciudad
+  country:
+    displayName: País
+  formula.location:
+    displayName: Ubicación
+views:
+  - type: table
+    name: Lista de Atletas
+    order:
+      - file.name
+      - formula.displayName
+      - username
+      - email
+      - phone
+      - formula.age
+      - formula.location
+    limit: 50
+  - type: cards
+    name: Tarjetas de Atletas
+    order:
+      - avatarUrl
+      - formula.displayName
+      - username
+      - formula.location
+      - bio
+    limit: 30

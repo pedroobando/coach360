@@ -1,0 +1,61 @@
+filters:
+  and:
+    - file.hasTag("coach-social-network")
+    - 'file.inFolder("02-ACTORES")'
+
+formulas:
+  typeIcon: 'if(type == "instagram", "📷", if(type == "facebook", "👥", if(type == "youtube", "📺", if(type == "twitter", "🐦", if(type == "website", "🌐", if(type == "tiktok", "🎵", if(type == "linkedin", "💼", "🔗")))))))'
+  urlShort: 'if(socialNetworkUrl, socialNetworkUrl.replace("https://", "").replace("http://", "").replace("www.", ""), "")'
+
+properties:
+  id:
+    displayName: "ID"
+  coachId:
+    displayName: "Coach ID"
+  socialNetworkName:
+    displayName: "Nombre"
+  type:
+    displayName: "Tipo"
+  formula.typeIcon:
+    displayName: ""
+  socialNetworkUrl:
+    displayName: "URL"
+  formula.urlShort:
+    displayName: "URL Corta"
+
+views:
+  - type: table
+    name: "Todas las Redes Sociales"
+    order:
+      - file.name
+      - coachId
+      - formula.typeIcon
+      - type
+      - socialNetworkName
+      - formula.urlShort
+    groupBy:
+      property: type
+      direction: ASC
+    limit: 100
+
+  - type: table
+    name: "Por Coach"
+    order:
+      - coachId
+      - formula.typeIcon
+      - type
+      - socialNetworkName
+      - socialNetworkUrl
+    groupBy:
+      property: coachId
+      direction: ASC
+    limit: 100
+
+  - type: cards
+    name: "Vista de Redes"
+    order:
+      - formula.typeIcon
+      - socialNetworkName
+      - type
+      - formula.urlShort
+    limit: 50

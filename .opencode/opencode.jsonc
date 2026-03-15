@@ -1,0 +1,48 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/kimi-k2.5",
+  "small_model": "opencode-go/minimax-m2.5",
+  "provider": {
+    "opencode-go": {
+      "options": {
+        "apiKey": "sk-sbOfvxZrwZyDPIVItTwuI9GcLwjzRI1DVYp5p8TMXj7e66l60pWFC5nHVqkzjnDd",
+      },
+    },
+  },
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "npx skills *": "allow"
+    },
+    "edit": "ask",
+    "write": "ask",
+  },
+
+  "mcp": {
+    "shadcn": {
+      "type": "local",
+      "command": ["npx", "shadcn@latest", "mcp"],
+      "enabled": true,
+    },
+    "nextjs": {
+      "type": "local",
+      "command": ["npx", "-y", "next-devtools-mcp@latest"],
+      "enabled": true,
+    },
+    "better-auth": {
+      "type": "remote",
+      "url": "https://context7.com/better-auth/better-auth",
+      "enabled": true,
+    },
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "CONTEXT7_API_KEY": "ctx7sk-aae0191a-2c0c-4855-aa42-dd804b001a5d",
+      },
+      "enabled": true,
+    },
+  },
+
+  "autoupdate": true,
+}

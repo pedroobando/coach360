@@ -1,36 +1,175 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coach360 / CoachRun
 
-## Getting Started
+Plataforma que conecta coaches deportivos con atletas. Modelo de negocio tipo OnlyFans aplicado al deporte.
 
-First, run the development server:
+## Stack Tecnológico
+
+- **Framework:** Next.js 16 + React 19 + TypeScript
+- **Estilos:** Tailwind CSS v4
+- **UI Components:** shadcn/ui
+- **Base de datos:** PostgreSQL
+- **ORM:** Drizzle ORM
+- **Autenticación:** Better Auth
+- **Almacenamiento:** MinIO (S3-compatible)
+- **Gestor de paquetes:** pnpm
+
+## Infraestructura
+
+### Servicios Docker
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Iniciar todos los servicios
+docker-compose up -d
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Servicio | Puerto | Descripción |
+|----------|--------|-------------|
+| PostgreSQL | 5446 | Base de datos principal |
+| MinIO API | 9200 | Almacenamiento de archivos |
+| MinIO Console | 9201 | Interfaz web de MinIO |
+| pgAdmin | 8091 | Administración de PostgreSQL |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts Disponibles
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Desarrollo
+pnpm dev              # Iniciar servidor de desarrollo Next.js
 
-## Learn More
+# Build
+pnpm build            # Build de producción
+pnpm start            # Iniciar servidor de producción
 
-To learn more about Next.js, take a look at the following resources:
+# Linting
+pnpm lint             # Ejecutar ESLint
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Base de datos
+pnpm db:generate      # Generar migraciones Drizzle
+pnpm db:migrate       # Ejecutar migraciones
+pnpm db:studio        # Abrir Drizzle Studio
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Docker
+docker-compose up -d  # Iniciar servicios
+docker-compose down   # Detener servicios
+```
 
-## Deploy on Vercel
+## Estructura del Proyecto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+src/
+├── app/                    # Next.js App Router
+├── components/             # Componentes reutilizables
+├── lib/                    # Utilidades y helpers
+├── db/                     # Esquemas y configuración de Drizzle
+├── types/                  # Definiciones de TypeScript
+├── hooks/                  # Custom React hooks
+└── services/               # Lógica de API/Backend
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+obsidean/                   # Documentación completa (Obsidian)
+├── 01-FUNDAMENTOS/         # Visión, modelo de negocio
+├── 02-ACTORES/            # Coaches y Atletas
+├── 03-PLANES/             # Estructura de planes
+├── 04-FUNCIONALIDADES/    # Features principales
+├── 05-MONETIZACIÓN/       # Precios y comisiones
+├── 06-FLUJOS/             # Flujos de usuario
+├── 07-ONBOARDING/         # Proceso de registro
+└── 08-DATABASE/           # Esquema de base de datos
+```
+
+## Modelo de Negocio
+
+- **Coaches** crean planes de entrenamiento/nutrición (Grupales o Individuales)
+- **Atletas** se suscriben a planes y los ejecutan
+- **Precios:** $4.99 - $49.99 USD mensuales (fijados por el coach)
+- **Comisión:** 20% para la plataforma
+- **Pago mínimo a coaches:** $50 USD
+
+## Tipos de Planes
+
+### Por Tipo
+- **Grupal:** Múltiples atletas, sincronizado
+- **Individual:** Un atleta, personalizado
+
+### Por Clase
+- **Entrenamiento:** Running, CrossFit, Ciclismo, etc.
+- **Nutrición:** Planes alimenticios con macronutrientes
+
+## Estructura Jerárquica
+
+```
+Plan
+├── Week (1-N)
+    ├── Day (Domingo-Sábado)
+        ├── Block (Calentamiento, Trabajo, Vuelta a la calma)
+            └── Activity (Ejercicios, comidas, etc.)
+```
+
+## Características Principales
+
+- **Cronómetro Nativo:** Para atletas sin reloj GPS
+- **Calendario Unificado:** Vista consolidada de todos los planes
+- **Sistema de Calificaciones:** Rating 1-5 estrellas para planes
+- **Verificación de Coaches:** Proceso de validación de identidad
+
+## Configuración de Desarrollo
+
+### Variables de Entorno
+
+El archivo `.env` ya está configurado con valores de desarrollo:
+
+```env
+# Base de datos
+DATABASE_URL=postgresql://coach360:123456789@localhost:5446/coach360
+
+# Better Auth
+BETTER_AUTH_URL=http://localhost:3000
+
+# MinIO
+MINIO_ENDPOINT=bucket
+MINIO_PORT=9000
+MINIO_BUCKET_NAME=coach360-uploads
+```
+
+### Primeros Pasos
+
+1. **Instalar dependencias:**
+   ```bash
+   pnpm install
+   ```
+
+2. **Iniciar servicios Docker:**
+   ```bash
+   docker-compose up -d
+   ```
+
+3. **Generar y ejecutar migraciones:**
+   ```bash
+   pnpm db:generate
+   pnpm db:migrate
+   ```
+
+4. **Iniciar servidor de desarrollo:**
+   ```bash
+   pnpm dev
+   ```
+
+5. **Abrir en navegador:** http://localhost:3000
+
+## Documentación
+
+La documentación completa del proyecto está en el directorio `/obsidean/` en formato Markdown compatible con Obsidian.
+
+- **Índice:** `obsidean/00-ÍNDICES/ÍNDICE - CoachRun.md`
+- **Fundamentos:** `obsidean/01-FUNDAMENTOS/`
+- **Database Schema:** `obsidean/08-DATABASE/00-INDICE-Entidades.md`
+
+## Convenciones
+
+- **Gestor de paquetes:** Siempre usar `pnpm`
+- **Componentes UI:** Usar shadcn/ui (`npx shadcn add [componente]`)
+- **Estilos:** Tailwind CSS con clases utilitarias
+- **Base de datos:** Drizzle ORM con PostgreSQL
+- **TipoScript:** Modo estricto habilitado
+
+## Licencia
+
+Privado - Coach360
