@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, glosario, definiciones, abreviaturas, terminos]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # 99 - Glosario
@@ -319,4 +320,5 @@ Rango de frecuencia cardíaca que indica intensidad de esfuerzo.
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #glosario #definiciones #abreviaturas #terminos*

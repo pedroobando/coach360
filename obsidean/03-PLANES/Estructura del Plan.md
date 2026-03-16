@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, planes, estructura, campos, datos, semanas]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Estructura del Plan
@@ -278,7 +279,7 @@ La estructura dispersa permite generar:
 
 ## 🔄 Sincronización (Planes Grupales)
 
-Cuando un [[Coach]] edita un plan grupal:
+Cuando una [[Persona|persona]] edita un plan grupal:
 
 1. **Cambio en estructura** → Se propaga a todos los atletas
 2. **Notificación push** → "El coach actualizó el plan"
@@ -299,11 +300,12 @@ Ver ejemplos detallados:
 
 ## 🔗 Navegación
 
-**Anterior:** [[Atleta]]  
+**Anterior:** [[Persona]]  
 **Siguiente:** [[Tipos de Plan - Grupal vs Individual]]  
 **Relacionados:** [[Unidades de Medida]] | [[Disciplinas y Especialidades]] | [[Clases de Plan - Entrenamiento]] | [[Clases de Plan - Nutrición]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #planes #estructura #datos #semanas*

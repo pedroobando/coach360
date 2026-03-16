@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, planes, entrenamiento, deporte, ejercicio, disciplinas]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Clases de Plan: Entrenamiento
@@ -285,4 +286,5 @@ Bloque: Accesorio
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #planes #entrenamiento #deporte #ejercicio #running*

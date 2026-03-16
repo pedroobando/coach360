@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, onboarding, coach, perfil, verificacion, registro]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Perfil y Verificación del Coach
@@ -11,7 +12,7 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-Proceso de registro y verificación para que un [[Coach]] pueda crear planes y recibir pagos en CoachRun.
+Proceso de registro y verificación para que una [[Persona|persona]] pueda crear planes y recibir pagos en CoachRun.
 
 ---
 
@@ -346,9 +347,10 @@ Próximos pasos:
 
 **Anterior:** [[Flujo 5 - Coach revisión Diaria]]  
 **Siguiente:** [[99 - Glosario]]  
-**Relacionados:** [[Coach]] | [[Disciplinas y Especialidades]] | [[Precios y Comisiones]]
+**Relacionados:** [[Persona]] | [[Disciplinas y Especialidades]] | [[Precios y Comisiones]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #onboarding #coach #perfil #verificacion #registro*

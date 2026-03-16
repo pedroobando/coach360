@@ -2,7 +2,7 @@
 title: TrainingActivity - Catálogo del Coach
 description: Actividades de entrenamiento reutilizables creadas por el coach
 tags: [coachrun, database, training-activity, entity, catalog]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # TrainingActivity (Catálogo)
@@ -42,7 +42,7 @@ date: 2024-03-15
 
 > [!important] Relaciones
 > 
-- **[[Coach]]** - Coach propietario del catálogo
+- **[[Persona|Coach]]** - Persona propietaria del catálogo
 - **[[TrainingBlockActivity-DB-Fields|TrainingBlockActivity]]** - Instancias en planes
 
 ## Ejemplo JSON
@@ -80,4 +80,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

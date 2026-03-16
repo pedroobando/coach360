@@ -2,7 +2,7 @@
 title: Block - Entidad Core
 description: Representa un bloque de actividades dentro de un día
 tags: [coachrun, database, block, entity, core]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # Block (Entidad Core)
@@ -101,4 +101,4 @@ Day 5
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

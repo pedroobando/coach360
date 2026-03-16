@@ -2,7 +2,7 @@
 title: Day - Entidad Core
 description: Representa un día específico dentro de una semana
 tags: [coachrun, database, day, entity, core]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # Day (Entidad Core)
@@ -61,4 +61,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

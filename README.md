@@ -1,6 +1,21 @@
-# Coach360 / CoachRun
+# CoachRun
 
-Plataforma que conecta coaches deportivos con atletas. Modelo de negocio tipo OnlyFans aplicado al deporte.
+Aplicación móvil marketplace P2P que conecta coaches deportivos con atletas para la gestión de planes de entrenamiento y nutrición. Modelo de negocio tipo OnlyFans aplicado al deporte.
+
+## 🚀 Descripción
+
+CoachRun democratiza el acceso al entrenamiento profesional permitiendo que cualquier persona pueda crear, compartir y monetizar planes de entrenamiento y nutrición deportiva, mientras otros pueden suscribirse y seguir estos planes de forma estructurada.
+
+**Filosofía:** "Cualquiera puede crear, cualquiera puede aprender. El conocimiento deportivo es de todos."
+
+## 📱 Características Principales
+
+- **Cronómetro Nativo:** Temporizador integrado sin necesidad de relojes GPS caros
+- **Calendario Unificado:** Vista semanal (Domingo a Sábado) de todos los planes activos
+- **Sistema de Calificaciones:** Ratings 1-5 estrellas con comentarios para construir reputación
+- **Multidisciplina:** Soporta Running, Triatlón, Ciclismo, Natación, CrossFit, Musculación y más
+- **Evidencias y Seguimiento:** Fotos, videos y notas de sesiones completadas
+- **Roles Fluidos:** Cualquier usuario puede ser creador y consumidor simultáneamente
 
 ## Stack Tecnológico
 
@@ -29,6 +44,37 @@ docker-compose up -d
 | MinIO Console | 9201 | Interfaz web de MinIO |
 | pgAdmin | 8091 | Administración de PostgreSQL |
 
+## 📋 Requisitos Previos
+
+- Node.js 20+
+- pnpm
+- PostgreSQL
+- MinIO (opcional para desarrollo local)
+
+## 🚀 Instalación
+
+```bash
+# Clonar el repositorio
+git clone <repository-url>
+cd coach360
+
+# Instalar dependencias (obligatorio usar pnpm)
+pnpm install
+
+# Configurar variables de entorno
+cp .env.example .env.local
+# Editar .env.local con tus configuraciones
+
+# Generar migraciones de base de datos
+pnpm db:generate
+
+# Ejecutar migraciones
+pnpm db:migrate
+
+# Iniciar servidor de desarrollo
+pnpm dev
+```
+
 ## Scripts Disponibles
 
 ```bash
@@ -52,124 +98,90 @@ docker-compose up -d  # Iniciar servicios
 docker-compose down   # Detener servicios
 ```
 
-## Estructura del Proyecto
+## 🗄 Estructura del Proyecto
 
 ```
-src/
+coach360/
 ├── app/                    # Next.js App Router
 ├── components/             # Componentes reutilizables
+│   ├── ui/                # Componentes shadcn/ui (NO MODIFICAR)
+│   └── custom/            # Componentes personalizados
 ├── lib/                    # Utilidades y helpers
-├── db/                     # Esquemas y configuración de Drizzle
 ├── types/                  # Definiciones de TypeScript
 ├── hooks/                  # Custom React hooks
-└── services/               # Lógica de API/Backend
-
-obsidean/                   # Documentación completa (Obsidian)
-├── 01-FUNDAMENTOS/         # Visión, modelo de negocio
-├── 02-ACTORES/            # Coaches y Atletas
-├── 03-PLANES/             # Estructura de planes
-├── 04-FUNCIONALIDADES/    # Features principales
-├── 05-MONETIZACIÓN/       # Precios y comisiones
-├── 06-FLUJOS/             # Flujos de usuario
-├── 07-ONBOARDING/         # Proceso de registro
-└── 08-DATABASE/           # Esquema de base de datos
+├── services/               # Lógica de API/Backend
+├── constants/              # Constantes del proyecto
+└── obsidean/              # Documentación completa
 ```
 
-## Modelo de Negocio
+## 🏗 Arquitectura de Datos
 
-- **Coaches** crean planes de entrenamiento/nutrición (Grupales o Individuales)
-- **Atletas** se suscriben a planes y los ejecutan
-- **Precios:** $4.99 - $49.99 USD mensuales (fijados por el coach)
-- **Comisión:** 20% para la plataforma
-- **Pago mínimo a coaches:** $50 USD
-
-## Tipos de Planes
-
-### Por Tipo
-- **Grupal:** Múltiples atletas, sincronizado
-- **Individual:** Un atleta, personalizado
-
-### Por Clase
-- **Entrenamiento:** Running, CrossFit, Ciclismo, etc.
-- **Nutrición:** Planes alimenticios con macronutrientes
-
-## Estructura Jerárquica
-
+### Jerarquía de Planes
 ```
-Plan
-├── Week (1-N)
-    ├── Day (Domingo-Sábado)
-        ├── Block (Calentamiento, Trabajo, Vuelta a la calma)
-            └── Activity (Ejercicios, comidas, etc.)
+Plan (Raíz)
+├── Week (Semana - 7 días: Dom a Sáb)
+│   └── Day (Día específico)
+│       └── Block (Bloque de actividades)
+│           ├── TrainingBlockActivity (Entrenamiento)
+│           └── NutritionBlockActivity (Nutrición)
 ```
 
-## Características Principales
+### Tipos de Plan
+- **Grupal:** Múltiples atletas, sincronizado en tiempo real
+- **Individual:** Un atleta específico, personalizado
 
-- **Cronómetro Nativo:** Para atletas sin reloj GPS
-- **Calendario Unificado:** Vista consolidada de todos los planes
-- **Sistema de Calificaciones:** Rating 1-5 estrellas para planes
-- **Verificación de Coaches:** Proceso de validación de identidad
+## 💰 Modelo de Monetización
 
-## Configuración de Desarrollo
+- **Rango de Precios:** $4.99 - $49.99/mes
+- **Comisión:** 20% para la app, 80% para el creador
+- **Planes Gratuitos:** Disponibles solo para planes grupales (limitados a 2 semanas, 30 atletas máximo)
+- **Pago Mínimo:** $50 USD para transferencia a creadores
 
-### Variables de Entorno
+## 🎨 Convenciones de Código
 
-El archivo `.env` ya está configurado con valores de desarrollo:
+### Estilo
+- **Indentación:** 2 espacios
+- **Comillas:** Simples
+- **Punto y coma:** Siempre
+- **Trailing commas:** Siempre
+- **Ancho máximo:** 120 caracteres
 
-```env
-# Base de datos
-DATABASE_URL=postgresql://coach360:123456789@localhost:5446/coach360
+### Nomenclatura
+- **Componentes:** PascalCase (`TrainingPlan.tsx`)
+- **Funciones/Variables:** camelCase (`getWorkoutById`)
+- **Tipos/Interfaces:** PascalCase (`IUser`, `TPlanType`)
+- **Archivos:** kebab-case (`api-utils.ts`)
 
-# Better Auth
-BETTER_AUTH_URL=http://localhost:3000
+## 📚 Documentación
 
-# MinIO
-MINIO_ENDPOINT=bucket
-MINIO_PORT=9000
-MINIO_BUCKET_NAME=coach360-uploads
-```
+La documentación completa del proyecto se encuentra en el directorio `/obsidean/`:
 
-### Primeros Pasos
+- **00-ÍNDICES/** - Índices y mapas del proyecto
+- **01-FUNDAMENTOS/** - Conceptos base y filosofía
+- **02-ACTORES/** - Personas, roles y perfiles
+- **03-PLANES/** - Estructura de planes y sesiones
+- **04-FUNCIONALIDADES/** - Features y capacidades
+- **05-MONETIZACIÓN/** - Modelo de negocio
+- **06-FLUJOS/** - Flujos de usuario principales
+- **07-ONBOARDING/** - Proceso de registro
+- **08-DATABASE/** - Esquema de base de datos
 
-1. **Instalar dependencias:**
-   ```bash
-   pnpm install
-   ```
+## 🤝 Contribución
 
-2. **Iniciar servicios Docker:**
-   ```bash
-   docker-compose up -d
-   ```
+1. Fork el proyecto
+2. Crea tu rama de feature (`git checkout -b feature/amazing-feature`)
+3. Commit tus cambios (`git commit -m 'Add amazing feature'`)
+4. Push a la rama (`git push origin feature/amazing-feature`)
+5. Abre un Pull Request
 
-3. **Generar y ejecutar migraciones:**
-   ```bash
-   pnpm db:generate
-   pnpm db:migrate
-   ```
+## 📄 Licencia
 
-4. **Iniciar servidor de desarrollo:**
-   ```bash
-   pnpm dev
-   ```
+Este proyecto es propietario. Todos los derechos reservados.
 
-5. **Abrir en navegador:** http://localhost:3000
+## 📞 Contacto
 
-## Documentación
+Para más información sobre el proyecto, consulta la documentación en `/obsidean/` o contacta al equipo de desarrollo.
 
-La documentación completa del proyecto está en el directorio `/obsidean/` en formato Markdown compatible con Obsidian.
+---
 
-- **Índice:** `obsidean/00-ÍNDICES/ÍNDICE - CoachRun.md`
-- **Fundamentos:** `obsidean/01-FUNDAMENTOS/`
-- **Database Schema:** `obsidean/08-DATABASE/00-INDICE-Entidades.md`
-
-## Convenciones
-
-- **Gestor de paquetes:** Siempre usar `pnpm`
-- **Componentes UI:** Usar shadcn/ui (`npx shadcn add [componente]`)
-- **Estilos:** Tailwind CSS con clases utilitarias
-- **Base de datos:** Drizzle ORM con PostgreSQL
-- **TipoScript:** Modo estricto habilitado
-
-## Licencia
-
-Privado - Coach360
+**Última actualización:** 2026-03-15

@@ -2,7 +2,7 @@
 title: Plan - Entidad Core
 description: Entidad base que representa un plan de entrenamiento o nutrición
 tags: [coachrun, database, plan, entity, core]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # Plan (Entidad Core)
@@ -71,7 +71,7 @@ date: 2024-03-15
 
 > [!important] Relaciones Principales
 > 
-- **[[Coach]]** - Coach que creó el plan
+- **[[Persona|Coach]]** - Persona que creó el plan
 - **[[Week-DB-Fields|Week]]** - Semanas que componen el plan
 - **[[TrainingPlan-DB-Fields|TrainingPlan]]** - Extensión si es entrenamiento
 - **[[NutritionPlan-DB-Fields|NutritionPlan]]** - Extensión si es nutrición
@@ -115,4 +115,4 @@ Plan (Core)
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

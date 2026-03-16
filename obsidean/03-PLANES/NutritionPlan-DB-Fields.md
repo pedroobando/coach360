@@ -2,7 +2,7 @@
 title: NutritionPlan - Extensión de Plan
 description: Extensión específica para planes de nutrición
 tags: [coachrun, database, nutrition-plan, entity, extension]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # NutritionPlan (Extensión)
@@ -85,4 +85,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

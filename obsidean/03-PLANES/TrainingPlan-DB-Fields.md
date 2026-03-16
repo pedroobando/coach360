@@ -2,7 +2,7 @@
 title: TrainingPlan - Extensión de Plan
 description: Extensión específica para planes de entrenamiento
 tags: [coachrun, database, training-plan, entity, extension]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # TrainingPlan (Extensión)
@@ -61,4 +61,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

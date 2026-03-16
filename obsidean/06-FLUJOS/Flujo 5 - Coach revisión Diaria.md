@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, flujo, revision, diaria, trabajo, evolucion, coach]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Flujo 5: Coach Revisión Diaria (Trabajo y Evolución)
@@ -11,7 +12,7 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-El [[Coach]] supervisa diariamente el trabajo de sus [[Atleta|atletas]] y grupos, detectando avances, riesgos y oportunidades de intervención inmediata.
+La [[Persona|persona]] supervisa diariamente el trabajo de otras [[Persona|personas]] y grupos, detectando avances, riesgos y oportunidades de intervención inmediata.
 
 Este flujo transforma la app de "envío semanal" a "acompañamiento continuo".
 
@@ -19,7 +20,7 @@ Este flujo transforma la app de "envío semanal" a "acompañamiento continuo".
 
 ## 👤 Actor Principal
 
-[[Coach]]
+[[Persona|Coach]]
 
 ---
 
@@ -280,9 +281,10 @@ PROGRAMAR:
 
 **Anterior:** [[Flujo 4 - Coach revisa Semana]]  
 **Siguiente:** [[Perfil y Verificación del Coach]]  
-**Relacionados:** [[Coach]] | [[Atleta]] | [[Calendario Unificado]]
+**Relacionados:** [[Persona]] | [[Calendario Unificado]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #flujo #revision #diaria #trabajo #evolucion #coach*

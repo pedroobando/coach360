@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, funcionalidades, calendario, unificado, vista]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Calendario Unificado
@@ -232,9 +233,10 @@ Todo día - Nutrición
 
 **Anterior:** [[Cronómetro Nativo]]  
 **Siguiente:** [[Sistema de Calificaciones]]  
-**Relacionados:** [[Atleta]] | [[Estructura del Plan]]
+**Relacionados:** [[Persona]] | [[Estructura del Plan]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #funcionalidades #calendario #unificado*

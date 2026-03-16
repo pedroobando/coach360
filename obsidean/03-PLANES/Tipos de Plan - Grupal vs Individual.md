@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, planes, tipos, grupal, individual, sincronizacion]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Tipos de Plan: Grupal vs Individual
@@ -224,4 +225,5 @@ Ver: [[Flujo 2 - Coach crea Plan Individual]]
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #planes #tipos #grupal #individual #sincronizacion*

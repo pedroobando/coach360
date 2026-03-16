@@ -2,7 +2,7 @@
 title: NutritionActivity - Catálogo del Coach
 description: Alimentos y comidas reutilizables creadas por el coach
 tags: [coachrun, database, nutrition-activity, entity, catalog]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # NutritionActivity (Catálogo)
@@ -42,7 +42,7 @@ date: 2024-03-15
 
 > [!important] Relaciones
 > 
-- **[[Coach]]** - Coach propietario del catálogo
+- **[[Persona|Coach]]** - Persona propietaria del catálogo
 - **[[NutritionBlockActivity-DB-Fields|NutritionBlockActivity]]** - Instancias en planes
 
 ## Ejemplo JSON
@@ -85,4 +85,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

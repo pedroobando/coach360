@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, monetizacion, precios, comisiones, pagos, ingresos]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Precios y Comisiones
@@ -290,9 +291,10 @@ Monto: $799.20
 
 **Anterior:** [[Sistema de Calificaciones]]  
 **Siguiente:** [[Planes Gratuitos vs Pagos]]  
-**Relacionados:** [[02 - Modelo de Negocio]] | [[Coach]] | [[Perfil y Verificación del Coach]]
+**Relacionados:** [[02 - Modelo de Negocio]] | [[Persona]] | [[Perfil y Verificación del Coach]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #monetizacion #precios #comisiones #pagos #ingresos*

@@ -2,7 +2,7 @@
 title: TrainingBlockActivity - Instancia en Plan
 description: Instancia específica de una actividad dentro de un bloque de entrenamiento
 tags: [coachrun, database, training-block-activity, entity, instance]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # TrainingBlockActivity (Instancia)
@@ -101,4 +101,4 @@ date: 2024-03-15
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*

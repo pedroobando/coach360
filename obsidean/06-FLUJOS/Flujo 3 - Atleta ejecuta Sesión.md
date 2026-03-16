@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, flujo, ejecucion, atleta, cronometro, evidencias]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Flujo 3: Atleta ejecuta Sesión
@@ -11,13 +12,13 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-El [[Atleta]] completa su sesión del día utilizando el [[Cronómetro Nativo]] o registro manual, y sube las evidencias requeridas.
+La [[Persona|persona]] completa su sesión del día utilizando el [[Cronómetro Nativo]] o registro manual, y sube las evidencias requeridas.
 
 ---
 
 ## 👤 Actor Principal
 
-[[Atleta]]
+[[Persona|Atleta]]
 
 ---
 
@@ -297,9 +298,10 @@ Confirmar
 
 **Anterior:** [[Flujo 2 - Coach crea Plan Individual]]  
 **Siguiente:** [[Flujo 4 - Coach revisa Semana]]  
-**Relacionados:** [[Cronómetro Nativo]] | [[Atleta]] | [[Calendario Unificado]]
+**Relacionados:** [[Cronómetro Nativo]] | [[Persona]] | [[Calendario Unificado]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #flujo #ejecucion #atleta #cronometro*

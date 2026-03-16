@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, flujo, revision, semanal, cierre, coach]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Flujo 4: Coach revisa Semana (Cierre)
@@ -11,7 +12,7 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-El [[Coach]] realiza una revisión completa de la semana de un [[Atleta]] o grupo, analizando cumplimiento, evolución y evidencias.
+La [[Persona|persona]] realiza una revisión completa de la semana de otra [[Persona|persona]] o grupo, analizando cumplimiento, evolución y evidencias.
 
 Esta revisión es profunda y se realiza una vez por semana (diferente a la [[Flujo 5 - Coach revisión Diaria|revisión diaria]]).
 
@@ -19,7 +20,7 @@ Esta revisión es profunda y se realiza una vez por semana (diferente a la [[Flu
 
 ## 👤 Actor Principal
 
-[[Coach]]
+[[Persona|Coach]]
 
 ---
 
@@ -283,9 +284,10 @@ Botón: [CERRAR SEMANA]
 
 **Anterior:** [[Flujo 3 - Atleta ejecuta Sesión]]  
 **Siguiente:** [[Flujo 5 - Coach revisión Diaria]]  
-**Relacionados:** [[Coach]] | [[Atleta]] | [[Sistema de Calificaciones]]
+**Relacionados:** [[Persona]] | [[Sistema de Calificaciones]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #flujo #revision #semanal #cierre #coach*

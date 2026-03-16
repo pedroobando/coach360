@@ -1,62 +1,68 @@
 ---
+date: 2026-03-15
 tags: [coachrun, fundamentos, idea, concepto, vision]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # 00 - Idea Principal y Concepto
 
-> **"El coach es el creador, la app es su plataforma. El atleta ejecuta, evoluciona y califica."**
+> **"Cualquiera puede crear, cualquiera puede aprender. El conocimiento deportivo es de todos."**
 
 ---
 
 ## 🎯 Definición
 
-**CoachRun** es una aplicación móvil que conecta coaches deportivos con atletas para la gestión de planes de entrenamiento y nutrición.
+**CoachRun** es una aplicación móvil marketplace que conecta personas para compartir y consumir planes de entrenamiento y nutrición.
 
-Funciona bajo un modelo de negocio tipo [[Modelo OnlyFans]]:
-- Los [[Coach|coaches]] crean y monetizan su conocimiento
-- Los [[Atleta|atletas]] pagan suscripción mensual por acceder a planes
+Funciona bajo un modelo de negocio P2P (peer-to-peer):
+- Las [[Persona|personas]] crean y monetizan su conocimiento deportivo
+- Las [[Persona|personas]] pueden suscribirse a planes de otras personas
+- Cualquiera puede ser creador, consumidor, o ambos simultáneamente
 - La plataforma facilita la conexión y cobra comisión
 
 ---
 
-## 💡 Inspiración: Modelo OnlyFans
+## 💡 Inspiración: Marketplace P2P
 
-| OnlyFans | CoachRun |
+| Marketplace Tradicional | CoachRun |
 |----------|----------|
-| Creador de contenido | [[Coach]] (experto deportivo) |
-| Suscriptor/Pagador | [[Atleta]] (deportista) |
-| Contenido exclusivo | [[Clases de Plan - Entrenamiento\|Planes de entrenamiento]] y [[Clases de Plan - Nutrición\|nutrición]] |
+| Creador de contenido | [[Persona]] (cualquiera con conocimiento deportivo) |
+| Consumidor/Pagador | [[Persona]] (cualquiera que busca planes) |
+| Contenido | [[Clases de Plan - Entrenamiento|Planes de entrenamiento]] y [[Clases de Plan - Nutrición|nutrición]] |
 | Monetización | Suscripción mensual por plan |
 | Comisión plataforma | 20% para la app |
+| Roles | Fluidos (creador ↔ consumidor) |
 
 ---
 
 ## 🎖️ Filosofía del Producto
 
-### Para el Coach
-> "Tu conocimiento tiene valor. Crea, cobra y haz crecer tu comunidad."
+### Para el Creador
+> "Tu conocimiento tiene valor. Crea, comparte y monetiza tu expertise."
 
-- Control total sobre sus planes
-- Flexibilidad para especializarse en múltiples disciplinas
-- Perfil público verificado que genera confianza
+- Control total sobre tus planes
+- Flexibilidad para especializarte en múltiples disciplinas
+- Perfil público que genera confianza
 - Herramientas profesionales de seguimiento
+- No necesitas certificaciones formales para empezar
 
-### Para el Atleta
+### Para el Consumidor
 > "Accede a entrenamiento profesional desde tu smartphone."
 
-- Múltiples coaches según necesidades
+- Múltiples planes según tus necesidades
 - Cronómetro nativo (no requiere GPS caro)
-- Calendario unificado con todos los planes
-- Calificaciones para elegir los mejores coaches
+- Calendario unificado con todos tus planes
+- Calificaciones para elegir los mejores planes
+- Puedes pasar de consumidor a creador en cualquier momento
 
 ---
 
 ## 🔑 Diferenciadores Clave
 
 1. **Multidisciplina Real**
-   - Un atleta puede tener: [[Coach]] de maratón + [[Coach]] de gimnasio + [[Nutricionista]]
+   - Una persona puede tener: Plan de maratón + Plan de gimnasio + Plan de nutrición
    - Todo en una sola app con [[Calendario Unificado]]
+   - De diferentes creadores simultáneamente
 
 2. **Independencia de Planes**
    - [[Tipos de Plan - Grupal vs Individual|Plan grupal]] ≠ [[Tipos de Plan - Grupal vs Individual|plan individual]]
@@ -64,13 +70,20 @@ Funciona bajo un modelo de negocio tipo [[Modelo OnlyFans]]:
    - Pero ambos pueden coexistir para el mismo objetivo
 
 3. **Democratización del Deporte**
-   - [[Cronómetro Nativo]] para atletas sin reloj GPS
+   - [[Cronómetro Nativo]] para personas sin reloj GPS
    - [[Planes Gratuitos vs Pagos|Planes gratis]] para empezar (limitados)
    - Accesible económicamente ($4.99-$49.99)
+   - No se requieren certificaciones para crear planes
 
-4. **Calificaciones Transparentes**
+4. **Roles Fluidos**
+   - Compra planes hoy, crea los tuyos mañana
+   - Un atleta experimentado puede convertirse en creador
+   - Un creador puede aprender de otros creadores
+
+5. **Calificaciones Transparentes**
    - [[Sistema de Calificaciones|Estrellas 1-5]] visibles para todos
-   - Los mejores coaches destacan orgánicamente
+   - Los mejores planes destacan orgánicamente
+   - Basado en calidad, no en credenciales
 
 ---
 
@@ -93,9 +106,10 @@ Ver: [[Disciplinas y Especialidades]]
 
 La app es **extensible por naturaleza**:
 
-- Nuevas disciplinas se agregan cuando coaches especializados se registran
+- Nuevas disciplinas se agregan cuando personas con conocimiento específico se registran
 - No hay límite teórico de tipos de planes
-- Cada coach define sus propias [[Unidades de Medida|unidades de medida]] según su disciplina
+- Cada persona define sus propias [[Unidades de Medida|unidades de medida]] según su disciplina
+- Cualquiera puede aportar su expertise, desde profesionales certificados hasta atletas experimentados
 
 Ejemplos futuros:
 - Yoga
@@ -103,6 +117,8 @@ Ejemplos futuros:
 - Escalada
 - Artes marciales
 - Esports (entrenamiento físico para gamers)
+- Recuperación de lesiones
+- Entrenamiento para adultos mayores
 
 ---
 
@@ -110,18 +126,21 @@ Ejemplos futuros:
 
 ### Corto Plazo
 - [ ] Lanzar con 10 disciplinas iniciales
-- [ ] Validar modelo de monetización
-- [ ] 100 coaches verificados
+- [ ] Validar modelo de monetización P2P
+- [ ] 100 creadores activos
+- [ ] 1,000 suscripciones activas
 
 ### Mediano Plazo
-- [ ] 10,000 atletas activos
+- [ ] 10,000 personas activas (creadores + consumidores)
 - [ ] Expandir a 20+ disciplinas
 - [ ] Integración con wearables (opcional)
+- [ ] Sistema de mentorías entre pares
 
 ### Largo Plazo
-- [ ] Marketplace de coaches certificados
-- [ ] Competencias virtuales
-- [ ] Red social deportiva
+- [ ] Marketplace consolidado con verificaciones opcionales
+- [ ] Competencias virtuales entre usuarios
+- [ ] Red social deportiva integrada
+- [ ] Programas de embajadores de la comunidad
 
 ---
 
@@ -129,11 +148,14 @@ Ejemplos futuros:
 
 | Métrica | Meta Inicial |
 |---------|--------------|
-| Coaches registrados | 100 |
-| Atletas activos | 1,000 |
+| Personas registradas | 1,500 |
+| Creadores activos | 100 |
+| Consumidores activos | 1,000 |
 | Planes creados | 500 |
+| Suscripciones activas | 1,000 |
 | Calificación promedio | > 4.0 estrellas |
 | Retención mensual | > 70% |
+| Personas con ambos roles | > 20% |
 
 ---
 
@@ -141,9 +163,10 @@ Ejemplos futuros:
 
 **Anterior:** [[ÍNDICE - CoachRun]]  
 **Siguiente:** [[01 - Problema que Resuelve]]  
-**Relacionados:** [[02 - Modelo de Negocio]] | [[Coach]] | [[Atleta]]
+**Relacionados:** [[02 - Modelo de Negocio]] | [[Persona]] | [[Certificaciones-y-Especializaciones]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Tags: #coachrun #idea #concepto #onlyfans #vision*
+*Última actualización: 2026-03-15*  
+*Tags: #coachrun #idea #concepto #marketplace #vision #persona*

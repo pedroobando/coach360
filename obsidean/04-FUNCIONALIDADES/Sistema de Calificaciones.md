@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, funcionalidades, calificaciones, estrellas, reviews, reputacion]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Sistema de Calificaciones
@@ -335,9 +336,10 @@ y cobró sin entregar el servicio. No recomendable."
 
 **Anterior:** [[Calendario Unificado]]  
 **Siguiente:** [[Precios y Comisiones]]  
-**Relacionados:** [[Coach]] | [[Atleta]] | [[Flujo 4 - Coach revisa Semana]]
+**Relacionados:** [[Persona]] | [[Flujo 4 - Coach revisa Semana]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #funcionalidades #calificaciones #estrellas #reviews #reputacion*

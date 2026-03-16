@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, funcionalidades, cronometro, temporizador, gps, nativo]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Cronómetro Nativo
@@ -272,9 +273,10 @@ ATLETA: "Series de pesas"
 
 **Anterior:** [[Disciplinas y Especialidades]]  
 **Siguiente:** [[Calendario Unificado]]  
-**Relacionados:** [[Flujo 3 - Atleta ejecuta Sesión]] | [[Atleta]] | [[Clases de Plan - Entrenamiento]]
+**Relacionados:** [[Flujo 3 - Atleta ejecuta Sesión]] | [[Persona]] | [[Clases de Plan - Entrenamiento]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #funcionalidades #cronometro #temporizador #gps #nativo*

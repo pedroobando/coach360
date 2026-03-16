@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, planes, gratuitos, limitaciones, freemium, conversion]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Planes Gratuitos vs Pagos
@@ -259,9 +260,10 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 
 **Anterior:** [[Precios y Comisiones]]  
 **Siguiente:** [[Flujo 1 - Coach crea Plan Grupal]]  
-**Relacionados:** [[Precios y Comisiones]] | [[Tipos de Plan - Grupal vs Individual]] | [[Coach]] | [[Atleta]]
+**Relacionados:** [[Precios y Comisiones]] | [[Tipos de Plan - Grupal vs Individual]] | [[Persona]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #planes #gratuitos #limitaciones #freemium #conversion*

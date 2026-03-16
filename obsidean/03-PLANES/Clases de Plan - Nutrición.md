@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, planes, nutricion, alimentacion, dietas, macros]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Clases de Plan: Nutrición
@@ -313,4 +314,5 @@ Macros: P: 130g | C: 610g | G: 58g
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #planes #nutricion #alimentacion #dietas #macros*

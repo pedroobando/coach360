@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, flujo, creacion, plan-grupal, coach]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Flujo 1: Coach crea Plan Grupal
@@ -11,13 +12,13 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-Crear un plan de entrenamiento o nutrición y asignarlo a múltiples [[Atleta|atletas]] simultáneamente mediante un [[Tipos de Plan - Grupal vs Individual|plan grupal]].
+Crear un plan de entrenamiento o nutrición y asignarlo a múltiples [[Persona|personas]] simultáneamente mediante un [[Tipos de Plan - Grupal vs Individual|plan grupal]].
 
 ---
 
 ## 👤 Actor Principal
 
-[[Coach]]
+[[Persona|Coach]]
 
 ---
 
@@ -230,9 +231,10 @@ Acciones disponibles:
 
 **Anterior:** [[Planes Gratuitos vs Pagos]]  
 **Siguiente:** [[Flujo 2 - Coach crea Plan Individual]]  
-**Relacionados:** [[Tipos de Plan - Grupal vs Individual]] | [[Estructura del Plan]] | [[Coach]]
+**Relacionados:** [[Tipos de Plan - Grupal vs Individual]] | [[Estructura del Plan]] | [[Persona]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #flujo #creacion #plan-grupal #coach*

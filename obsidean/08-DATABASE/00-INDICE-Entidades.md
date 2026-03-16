@@ -2,7 +2,7 @@
 title: ÍNDICE - Entidades de Base de Datos
 description: Lista completa de todas las entidades del sistema CoachRun
 tags: [coachrun, database, index, entities]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # ÍNDICE - Entidades de Base de Datos
@@ -214,5 +214,5 @@ SISTEMA COACHRUN
 
 ---
 
-*Última actualización: 2024-03-15*  
+*Última actualización: 2026-03-15*  
 *Total de entidades documentadas: 13*

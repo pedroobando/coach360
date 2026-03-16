@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, flujo, creacion, plan-individual, coach]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Flujo 2: Coach crea Plan Individual
@@ -11,13 +12,13 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Objetivo
 
-Crear un plan de entrenamiento o nutrición **personalizado** para un [[Atleta]] específico, adaptado a sus condiciones particulares.
+Crear un plan de entrenamiento o nutrición **personalizado** para una [[Persona|persona]] específica, adaptado a sus condiciones particulares.
 
 ---
 
 ## 👤 Actor Principal
 
-[[Coach]]
+[[Persona|Coach]]
 
 ---
 
@@ -265,9 +266,10 @@ Acciones disponibles:
 
 **Anterior:** [[Flujo 1 - Coach crea Plan Grupal]]  
 **Siguiente:** [[Flujo 3 - Atleta ejecuta Sesión]]  
-**Relacionados:** [[Tipos de Plan - Grupal vs Individual]] | [[Estructura del Plan]] | [[Coach]] | [[Atleta]]
+**Relacionados:** [[Tipos de Plan - Grupal vs Individual]] | [[Estructura del Plan]] | [[Persona]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #flujo #creacion #plan-individual #coach*

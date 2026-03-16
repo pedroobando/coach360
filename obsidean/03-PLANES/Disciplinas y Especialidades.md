@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, disciplinas, especialidades, deportes, running, ciclismo, natacion]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # Disciplinas y Especialidades
@@ -11,7 +12,7 @@ fecha-creacion: 2024-03-12
 
 ## 📋 Definición
 
-Las **Disciplinas y Especialidades** son las áreas deportivas en las que un [[Coach]] puede especializarse y crear planes.
+Las **Disciplinas y Especialidades** son las áreas deportivas en las que una [[Persona|persona]] puede especializarse y crear planes.
 
 La app es **extensible por diseño**: nuevas disciplinas se agregan cuando coaches especializados se registran.
 
@@ -122,7 +123,7 @@ La app es **extensible por diseño**: nuevas disciplinas se agregan cuando coach
 
 ### Cómo Funciona
 
-Al registrarse, el [[Coach]] selecciona su **checklist de especialidades**:
+Al registrarse, la [[Persona|persona]] selecciona su **checklist de especialidades**:
 
 ```
 SELECCIONA TUS ESPECIALIDADES:
@@ -223,9 +224,10 @@ PLANES: 12 disponibles
 
 **Anterior:** [[Clases de Plan - Nutrición]]  
 **Siguiente:** [[Unidades de Medida]]  
-**Relacionados:** [[Coach]] | [[Clases de Plan - Entrenamiento]] | [[Perfil y Verificación del Coach]]
+**Relacionados:** [[Persona]] | [[Clases de Plan - Entrenamiento]] | [[Perfil y Verificación del Coach]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #disciplinas #especialidades #deportes #running #ciclismo*

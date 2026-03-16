@@ -1,6 +1,7 @@
 ---
+date: 2026-03-15
 tags: [coachrun, problema, solucion, valor, whatsapp]
-fecha-creacion: 2024-03-12
+fecha-creacion: 2026-03-15
 ---
 
 # 01 - Problema que Resuelve
@@ -144,9 +145,10 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 
 **Anterior:** [[00 - Idea Principal y Concepto]]  
 **Siguiente:** [[02 - Modelo de Negocio]]  
-**Relacionados:** [[Coach]] | [[Atleta]] | [[Cronómetro Nativo]] | [[Sistema de Calificaciones]]
+**Relacionados:** [[Persona]] | [[Cronómetro Nativo]] | [[Sistema de Calificaciones]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
+*Última actualización: 2026-03-15*
 *Tags: #coachrun #problema #solucion #valor #whatsapp*

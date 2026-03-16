@@ -2,7 +2,7 @@
 title: NutritionBlockActivity - Instancia en Plan
 description: Instancia específica de un alimento dentro de un bloque de nutrición
 tags: [coachrun, database, nutrition-block-activity, entity, instance]
-date: 2024-03-15
+date: 2026-03-15
 ---
 
 # NutritionBlockActivity (Instancia)
@@ -138,4 +138,4 @@ TOTAL: 511 kcal | P: 69g | C: 38g | G: 8g
 
 ---
 
-*Última actualización: 2024-03-15*
+*Última actualización: 2026-03-15*
