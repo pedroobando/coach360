@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, glosario, definiciones, abreviaturas, terminos]
+tags: [coach360, glosario, definiciones, abreviaturas, terminos]
 fecha-creacion: 2026-03-15
 ---
 
@@ -315,10 +315,10 @@ Rango de frecuencia cardíaca que indica intensidad de esfuerzo.
 ## 🔗 Navegación
 
 **Anterior:** [[Perfil y Verificación del Coach]]  
-**Inicio:** [[ÍNDICE - CoachRun]]
+**Inicio:** [[ÍNDICE - Coach360]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #glosario #definiciones #abreviaturas #terminos*
+*Tags: #coach360 #glosario #definiciones #abreviaturas #terminos*

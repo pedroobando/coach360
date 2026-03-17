@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, fundamentos, idea, concepto, vision]
+tags: [coach360, fundamentos, idea, concepto, vision]
 fecha-creacion: 2026-03-15
 ---
 
@@ -12,7 +12,7 @@ fecha-creacion: 2026-03-15
 
 ## 🎯 Definición
 
-**CoachRun** es una aplicación móvil marketplace que conecta personas para compartir y consumir planes de entrenamiento y nutrición.
+**Coach360** es una aplicación web que se ve en el móvil, marketplace que conecta personas para compartir y consumir planes de entrenamiento y nutrición.
 
 Funciona bajo un modelo de negocio P2P (peer-to-peer):
 - Las [[Persona|personas]] crean y monetizan su conocimiento deportivo
@@ -24,7 +24,7 @@ Funciona bajo un modelo de negocio P2P (peer-to-peer):
 
 ## 💡 Inspiración: Marketplace P2P
 
-| Marketplace Tradicional | CoachRun |
+| Marketplace Tradicional | Coach360 |
 |----------|----------|
 | Creador de contenido | [[Persona]] (cualquiera con conocimiento deportivo) |
 | Consumidor/Pagador | [[Persona]] (cualquiera que busca planes) |
@@ -161,7 +161,7 @@ Ejemplos futuros:
 
 ## 🔗 Navegación
 
-**Anterior:** [[ÍNDICE - CoachRun]]  
+**Anterior:** [[ÍNDICE - Coach360]]  
 **Siguiente:** [[01 - Problema que Resuelve]]  
 **Relacionados:** [[02 - Modelo de Negocio]] | [[Persona]] | [[Certificaciones-y-Especializaciones]]
 
@@ -169,4 +169,4 @@ Ejemplos futuros:
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*  
-*Tags: #coachrun #idea #concepto #marketplace #vision #persona*
+*Tags: #coach360 #idea #concepto #marketplace #vision #persona*

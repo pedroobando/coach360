@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, funcionalidades, calificaciones, estrellas, reviews, reputacion]
+tags: [coach360, funcionalidades, calificaciones, estrellas, reviews, reputacion]
 fecha-creacion: 2026-03-15
 ---
 
@@ -342,4 +342,4 @@ y cobró sin entregar el servicio. No recomendable."
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #funcionalidades #calificaciones #estrellas #reviews #reputacion*
+*Tags: #coach360 #funcionalidades #calificaciones #estrellas #reviews #reputacion*

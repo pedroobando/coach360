@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, planes, tipos, grupal, individual, sincronizacion]
+tags: [coach360, planes, tipos, grupal, individual, sincronizacion]
 fecha-creacion: 2026-03-15
 ---
 
@@ -12,7 +12,7 @@ fecha-creacion: 2026-03-15
 
 ## 📋 Definición
 
-CoachRun ofrece dos tipos de planes según la cantidad de destinatarios:
+Coach360 ofrece dos tipos de planes según la cantidad de destinatarios:
 
 | Tipo | Destinatario | Sincronización | Uso Típico |
 |------|--------------|----------------|------------|
@@ -226,4 +226,4 @@ Ver: [[Flujo 2 - Coach crea Plan Individual]]
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #planes #tipos #grupal #individual #sincronizacion*
+*Tags: #coach360 #planes #tipos #grupal #individual #sincronizacion*

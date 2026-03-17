@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, planes, estructura, campos, datos, semanas]
+tags: [coach360, planes, estructura, campos, datos, semanas]
 fecha-creacion: 2026-03-15
 ---
 
@@ -308,4 +308,4 @@ Ver ejemplos detallados:
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #planes #estructura #datos #semanas*
+*Tags: #coach360 #planes #estructura #datos #semanas*

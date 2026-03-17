@@ -43,11 +43,6 @@
       "command": ["npx", "-y", "next-devtools-mcp@latest"],
       "enabled": true,
     },
-    "better-auth": {
-      "type": "remote",
-      "url": "https://context7.com/better-auth/better-auth",
-      "enabled": true,
-    },
     "context7": {
       "type": "remote",
       "url": "https://mcp.context7.com/mcp",

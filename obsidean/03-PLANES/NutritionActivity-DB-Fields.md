@@ -1,7 +1,7 @@
 ---
 title: NutritionActivity - Catálogo del Coach
 description: Alimentos y comidas reutilizables creadas por el coach
-tags: [coachrun, database, nutrition-activity, entity, catalog]
+tags: [coach360, database, nutrition-activity, entity, catalog]
 date: 2026-03-15
 ---
 

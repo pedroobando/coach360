@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, database, schema, persona, campos]
+tags: [coach360, database, schema, persona, campos]
 fecha-creacion: 2026-03-15
 version: 2.0
 ---
@@ -187,4 +187,4 @@ const person = await db.query.persons.findFirst({
 *Fecha de creación: 2026-03-15*  
 *Última actualización: 2026-03-15*
 *Versión: 2.0*  
-*Tags: #coachrun #database #schema #persona #campos #sql*
+*Tags: #coach360 #database #schema #persona #campos #sql*

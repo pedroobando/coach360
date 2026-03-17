@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, planes, gratuitos, limitaciones, freemium, conversion]
+tags: [coach360, planes, gratuitos, limitaciones, freemium, conversion]
 fecha-creacion: 2026-03-15
 ---
 
@@ -12,7 +12,7 @@ fecha-creacion: 2026-03-15
 
 ## 📋 Definición
 
-CoachRun ofrece **planes gratuitos limitados** como estrategia de "freemium":
+Coach360 ofrece **planes gratuitos limitados** como estrategia de "freemium":
 - Permite a los [[Coach|coaches]] demostrar su valor
 - Permite a los [[Atleta|atletas]] probar antes de pagar
 - Genera confianza y conversión a planes pagos
@@ -266,4 +266,4 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #planes #gratuitos #limitaciones #freemium #conversion*
+*Tags: #coach360 #planes #gratuitos #limitaciones #freemium #conversion*

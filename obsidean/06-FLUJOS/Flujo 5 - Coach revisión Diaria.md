@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, flujo, revision, diaria, trabajo, evolucion, coach]
+tags: [coach360, flujo, revision, diaria, trabajo, evolucion, coach]
 fecha-creacion: 2026-03-15
 ---
 
@@ -287,4 +287,4 @@ PROGRAMAR:
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #flujo #revision #diaria #trabajo #evolucion #coach*
+*Tags: #coach360 #flujo #revision #diaria #trabajo #evolucion #coach*

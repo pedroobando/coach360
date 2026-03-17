@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, funcionalidades, cronometro, temporizador, gps, nativo]
+tags: [coach360, funcionalidades, cronometro, temporizador, gps, nativo]
 fecha-creacion: 2026-03-15
 ---
 
@@ -14,7 +14,7 @@ fecha-creacion: 2026-03-15
 
 El **Cronómetro Nativo** es una funcionalidad integrada en la app que permite a los [[Atleta|atletas]] registrar sus sesiones de entrenamiento sin necesidad de reloj GPS externo.
 
-Es uno de los **diferenciadores clave** de CoachRun.
+Es uno de los **diferenciadores clave** de Coach360.
 
 ---
 
@@ -22,10 +22,10 @@ Es uno de los **diferenciadores clave** de CoachRun.
 
 ### Problema que Resuelve
 
-| Sin CoachRun | Con Cronómetro Nativo |
+| Sin Coach360 | Con Cronómetro Nativo |
 |--------------|----------------------|
 | Dependencia de Garmin, Polar, etc. ($200-$600) | Solo necesitas tu smartphone |
-| Datos dispersos en múltiples apps | Todo en CoachRun |
+| Datos dispersos en múltiples apps | Todo en Coach360 |
 | Sincronización manual | Automática e integrada |
 | Barrera de entrada económica | Accesible para todos |
 
@@ -198,7 +198,7 @@ RESULTADO:
 
 Si el atleta tiene reloj GPS:
 - Importar datos de Garmin, Polar, Suunto
-- Combinar: tiempo del wearable + estructura de CoachRun
+- Combinar: tiempo del wearable + estructura de Coach360
 - Validar: comparar datos manuales vs GPS
 
 **Nota:** Esta es una funcionalidad futura (v2.0)
@@ -279,4 +279,4 @@ ATLETA: "Series de pesas"
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #funcionalidades #cronometro #temporizador #gps #nativo*
+*Tags: #coach360 #funcionalidades #cronometro #temporizador #gps #nativo*

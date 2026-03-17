@@ -1,12 +1,12 @@
 ---
 date: 2026-03-15
-tags: [coachrun, disciplinas, especialidades, deportes, running, ciclismo, natacion]
+tags: [coach360, disciplinas, especialidades, deportes, running, ciclismo, natacion]
 fecha-creacion: 2026-03-15
 ---
 
 # Disciplinas y Especialidades
 
-> **"Toda disciplina deportiva tiene su espacio en CoachRun. Tu expertise es bienvenido."**
+> **"Toda disciplina deportiva tiene su espacio en Coach360. Tu expertise es bienvenido."**
 
 ---
 
@@ -230,4 +230,4 @@ PLANES: 12 disponibles
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #disciplinas #especialidades #deportes #running #ciclismo*
+*Tags: #coach360 #disciplinas #especialidades #deportes #running #ciclismo*

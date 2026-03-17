@@ -1,13 +1,13 @@
 ---
 title: ÍNDICE - Entidades de Base de Datos
-description: Lista completa de todas las entidades del sistema CoachRun
-tags: [coachrun, database, index, entities]
+description: Lista completa de todas las entidades del sistema Coach360
+tags: [coach360, database, index, entities]
 date: 2026-03-15
 ---
 
 # ÍNDICE - Entidades de Base de Datos
 
-> [!info] Sistema CoachRun
+> [!info] Sistema Coach360
 > Documentación completa de todas las entidades de la base de datos.
 
 ---
@@ -98,7 +98,7 @@ Usuarios del sistema: coaches y atletas.
 ## 📈 Jerarquía Completa del Sistema
 
 ```
-SISTEMA COACHRUN
+SISTEMA COACH360
 │
 ├── ACTORES
 │   ├── Coach

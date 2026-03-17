@@ -1,7 +1,7 @@
 ---
 title: TrainingActivity - Catálogo del Coach
 description: Actividades de entrenamiento reutilizables creadas por el coach
-tags: [coachrun, database, training-activity, entity, catalog]
+tags: [coach360, database, training-activity, entity, catalog]
 date: 2026-03-15
 ---
 

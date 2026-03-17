@@ -1,7 +1,7 @@
 ---
 title: Week - Entidad Core
 description: Representa una semana dentro de un plan
-tags: [coachrun, database, week, entity, core]
+tags: [coach360, database, week, entity, core]
 date: 2026-03-15
 ---
 

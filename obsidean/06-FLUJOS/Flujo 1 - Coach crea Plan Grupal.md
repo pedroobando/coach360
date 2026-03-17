@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, flujo, creacion, plan-grupal, coach]
+tags: [coach360, flujo, creacion, plan-grupal, coach]
 fecha-creacion: 2026-03-15
 ---
 
@@ -237,4 +237,4 @@ Acciones disponibles:
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #flujo #creacion #plan-grupal #coach*
+*Tags: #coach360 #flujo #creacion #plan-grupal #coach*

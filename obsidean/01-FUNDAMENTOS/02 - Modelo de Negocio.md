@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, monetizacion, precios, comisiones, onlyfans, negocio]
+tags: [coach360, monetizacion, precios, comisiones, onlyfans, negocio]
 fecha-creacion: 2026-03-15
 ---
 
@@ -12,9 +12,9 @@ fecha-creacion: 2026-03-15
 
 ## 💰 Modelo de Negocio: Marketplace P2P
 
-CoachRun opera como un marketplace deportivo peer-to-peer donde cualquier persona puede ser creadora y consumidora:
+Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier persona puede ser creadora y consumidora:
 
-| Elemento | Descripción CoachRun |
+| Elemento | Descripción Coach360 |
 |----------|---------------------|
 | **Creador** | [[Persona]] (cualquiera con conocimiento deportivo) |
 | **Consumidor** | [[Persona]] (cualquiera que busca planes) |
@@ -28,7 +28,7 @@ CoachRun opera como un marketplace deportivo peer-to-peer donde cualquier person
 
 ## 📊 Estructura de Ingresos
 
-### Para la App (CoachRun)
+### Para la App (Coach360)
 
 **Comisión Fija**: **20%** de cada suscripción
 
@@ -117,7 +117,7 @@ CoachRun opera como un marketplace deportivo peer-to-peer donde cualquier person
 ### Opción A: Recomendada (Más Segura)
 
 ```
-Consumidor paga → App CoachRun (procesador de pagos)
+Consumidor paga → App Coach360 (procesador de pagos)
                     ↓
          App retiene 20% (comisión)
                     ↓
@@ -208,4 +208,4 @@ Plan Avanzado $19.99 (upgrade)
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*  
-*Tags: #coachrun #monetizacion #marketplace #precios #comisiones #negocio #p2p*
+*Tags: #coach360 #monetizacion #marketplace #precios #comisiones #negocio #p2p*

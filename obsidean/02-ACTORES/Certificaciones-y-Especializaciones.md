@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, persona, certificaciones, especializaciones, credibilidad, opcional]
+tags: [coach360, persona, certificaciones, especializaciones, credibilidad, opcional]
 fecha-creacion: 2026-03-15
 version: 2.0
 ---
@@ -13,7 +13,7 @@ version: 2.0
 
 ## 🎯 Concepto Clave
 
-En CoachRun, las **certificaciones** y **especializaciones** son completamente **opcionales**. 
+En Coach360, las **certificaciones** y **especializaciones** son completamente **opcionales**. 
 
 No necesitas títulos formales para:
 - ✅ Crear planes
@@ -60,7 +60,7 @@ Documentos que acreditan formación formal en una disciplina deportiva.
 ### Proceso de Verificación
 
 1. **Subida**: La persona sube su certificado (PDF, imagen)
-2. **Revisión**: Equipo de CoachRun verifica autenticidad
+2. **Revisión**: Equipo de Coach360 verifica autenticidad
 3. **Aprobación**: Se marca como `isVerified = true`
 4. **Badge**: Aparece indicador "Certificación Verificada" en el perfil
 
@@ -256,4 +256,4 @@ Especializaciones:
 *Fecha de creación: 2026-03-15*  
 *Última actualización: 2026-03-15*
 *Versión: 2.0*  
-*Tags: #coachrun #certificaciones #especializaciones #credibilidad #verificacion #opcional*
+*Tags: #coach360 #certificaciones #especializaciones #credibilidad #verificacion #opcional*

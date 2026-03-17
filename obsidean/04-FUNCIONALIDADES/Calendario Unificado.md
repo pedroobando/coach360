@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, funcionalidades, calendario, unificado, vista]
+tags: [coach360, funcionalidades, calendario, unificado, vista]
 fecha-creacion: 2026-03-15
 ---
 
@@ -239,4 +239,4 @@ Todo día - Nutrición
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #funcionalidades #calendario #unificado*
+*Tags: #coach360 #funcionalidades #calendario #unificado*

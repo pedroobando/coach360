@@ -1,7 +1,7 @@
 ---
 title: Plan - Entidad Core
 description: Entidad base que representa un plan de entrenamiento o nutrición
-tags: [coachrun, database, plan, entity, core]
+tags: [coach360, database, plan, entity, core]
 date: 2026-03-15
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: NutritionBlockActivity - Instancia en Plan
 description: Instancia específica de un alimento dentro de un bloque de nutrición
-tags: [coachrun, database, nutrition-block-activity, entity, instance]
+tags: [coach360, database, nutrition-block-activity, entity, instance]
 date: 2026-03-15
 ---
 

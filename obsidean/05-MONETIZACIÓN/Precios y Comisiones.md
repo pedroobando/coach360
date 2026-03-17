@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, monetizacion, precios, comisiones, pagos, ingresos]
+tags: [coach360, monetizacion, precios, comisiones, pagos, ingresos]
 fecha-creacion: 2026-03-15
 ---
 
@@ -38,7 +38,7 @@ Los coaches pueden fijar el precio de sus planes dentro de este rango:
 
 ### Comisión de la App: 20%
 
-La app CoachRun retiene el 20% de cada suscripción como comisión.
+La app Coach360 retiene el 20% de cada suscripción como comisión.
 
 ### Distribución del Pago
 
@@ -48,7 +48,7 @@ Ejemplo: Plan a $9.99/mes
 ATLETA PAGA: $9.99
         ↓
 ┌─────────────────────────────────────┐
-│  APP COACHRUN (20%)                 │
+│  APP COACH360 (20%)                 │
 │  Retención: $2.00                   │
 │  • Mantenimiento plataforma         │
 │  • Procesamiento pagos              │
@@ -85,11 +85,11 @@ FLUJO SEGURO (Implementado):
 
 1. Atleta suscribe a plan
         ↓
-2. Atleta paga a CoachRun (Stripe/PayPal)
+2. Atleta paga a Coach360 (Stripe/PayPal)
         ↓
-3. CoachRun retiene 20%
+3. Coach360 retiene 20%
         ↓
-4. CoachRun acumula saldo del coach
+4. Coach360 acumula saldo del coach
         ↓
 5. Día 1 de mes siguiente:
    • Si saldo ≥ $50 → Transferencia bancaria
@@ -109,7 +109,7 @@ FLUJO SEGURO (Implementado):
 ```
 FLUJO DIRECTO (No recomendado):
 
-Atleta paga directo al Coach → Coach paga 20% a CoachRun
+Atleta paga directo al Coach → Coach paga 20% a Coach360
 ```
 
 **Problemas:**
@@ -297,4 +297,4 @@ Monto: $799.20
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #monetizacion #precios #comisiones #pagos #ingresos*
+*Tags: #coach360 #monetizacion #precios #comisiones #pagos #ingresos*

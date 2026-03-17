@@ -1,13 +1,13 @@
 ---
 date: 2026-03-15
-tags: [coachrun, persona, redes-sociales, perfil, visibilidad]
+tags: [coach360, persona, redes-sociales, perfil, visibilidad]
 fecha-creacion: 2026-03-15
 version: 2.0
 ---
 
 # Redes Sociales
 
-> **"Conecta tu presencia digital. Muestra quién eres más allá de CoachRun."**
+> **"Conecta tu presencia digital. Muestra quién eres más allá de Coach360."**
 
 ---
 
@@ -175,4 +175,4 @@ Redes Sociales:
 *Fecha de creación: 2026-03-15*  
 *Última actualización: 2026-03-15*
 *Versión: 2.0*  
-*Tags: #coachrun #redes-sociales #perfil #visibilidad #social-media*
+*Tags: #coach360 #redes-sociales #perfil #visibilidad #social-media*

@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, actores, persona, usuario, perfil]
+tags: [coach360, actores, persona, usuario, perfil]
 fecha-creacion: 2026-03-15
 version: 2.0
 ---
@@ -13,7 +13,7 @@ version: 2.0
 
 ## 🎯 Definición
 
-Una **Persona** en CoachRun es cualquier usuario registrado que puede:
+Una **Persona** en Coach360 es cualquier usuario registrado que puede:
 
 - **Crear** planes de entrenamiento y/o nutrición
 - **Consumir** planes creados por otras personas
@@ -192,7 +192,7 @@ Cada persona tiene un perfil público con métricas transparentes:
 
 ## 🔗 Navegación
 
-**Anterior:** [[ÍNDICE - CoachRun]]  
+**Anterior:** [[ÍNDICE - Coach360]]  
 **Siguiente:** [[Certificaciones-y-Especializaciones]]  
 **Relacionados:** 
 - [[Certificaciones-y-Especializaciones]] - Credenciales deportivas opcionales
@@ -205,4 +205,4 @@ Cada persona tiene un perfil público con métricas transparentes:
 *Fecha de creación: 2026-03-15*  
 *Última actualización: 2026-03-15*
 *Versión: 2.0 - Modelo Marketplace*  
-*Tags: #coachrun #persona #actor #perfil #marketplace #p2p*
+*Tags: #coach360 #persona #actor #perfil #marketplace #p2p*

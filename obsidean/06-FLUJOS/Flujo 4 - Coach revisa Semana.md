@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, flujo, revision, semanal, cierre, coach]
+tags: [coach360, flujo, revision, semanal, cierre, coach]
 fecha-creacion: 2026-03-15
 ---
 
@@ -290,4 +290,4 @@ Botón: [CERRAR SEMANA]
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #flujo #revision #semanal #cierre #coach*
+*Tags: #coach360 #flujo #revision #semanal #cierre #coach*

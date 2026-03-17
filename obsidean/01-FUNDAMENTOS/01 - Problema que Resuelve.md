@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, problema, solucion, valor, whatsapp]
+tags: [coach360, problema, solucion, valor, whatsapp]
 fecha-creacion: 2026-03-15
 ---
 
@@ -38,11 +38,11 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 
 ---
 
-## ✅ Solución CoachRun
+## ✅ Solución Coach360
 
 ### Para el Coach
 
-| Problema | Solución CoachRun |
+| Problema | Solución Coach360 |
 |----------|-------------------|
 | Texto plano | [[Estructura del Plan\|Constructor visual]] con bloques estructurados |
 | Sin seguimiento | [[Flujo 5 - Coach revisión Diaria\|Dashboard diario]] de cumplimiento y evolución |
@@ -54,7 +54,7 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 
 ### Para el Atleta
 
-| Problema | Solución CoachRun |
+| Problema | Solución Coach360 |
 |----------|-------------------|
 | Dependencia GPS | [[Cronómetro Nativo\|Cronómetro nativo]] Start/End en la app |
 | Confusión | [[Estructura del Plan\|Estructura visual clara]] con bloques definidos |
@@ -151,4 +151,4 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #problema #solucion #valor #whatsapp*
+*Tags: #coach360 #problema #solucion #valor #whatsapp*

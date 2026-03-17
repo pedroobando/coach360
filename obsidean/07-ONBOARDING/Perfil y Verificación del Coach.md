@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, onboarding, coach, perfil, verificacion, registro]
+tags: [coach360, onboarding, coach, perfil, verificacion, registro]
 fecha-creacion: 2026-03-15
 ---
 
@@ -12,7 +12,7 @@ fecha-creacion: 2026-03-15
 
 ## 📋 Objetivo
 
-Proceso de registro y verificación para que una [[Persona|persona]] pueda crear planes y recibir pagos en CoachRun.
+Proceso de registro y verificación para que una [[Persona|persona]] pueda crear planes y recibir pagos en Coach360.
 
 ---
 
@@ -95,7 +95,7 @@ para verificación. Nunca se comparte públicamente.
    - Tiempo: 2-5 minutos
 
 2. **Manual** - Siempre disponible
-   - Revisión por equipo de CoachRun
+   - Revisión por equipo de Coach360
    - Tiempo: 24-48 horas
    - Más precisa
 
@@ -199,7 +199,7 @@ TÉRMINOS Y CONDICIONES
 
 Por favor lee y acepta:
 
-☐ Términos de Servicio de CoachRun
+☐ Términos de Servicio de Coach360
   (Uso de la plataforma, responsabilidades)
 
 ☐ Política de Privacidad
@@ -353,4 +353,4 @@ Próximos pasos:
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #onboarding #coach #perfil #verificacion #registro*
+*Tags: #coach360 #onboarding #coach #perfil #verificacion #registro*

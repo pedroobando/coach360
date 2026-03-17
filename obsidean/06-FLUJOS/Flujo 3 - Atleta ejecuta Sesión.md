@@ -1,6 +1,6 @@
 ---
 date: 2026-03-15
-tags: [coachrun, flujo, ejecucion, atleta, cronometro, evidencias]
+tags: [coach360, flujo, ejecucion, atleta, cronometro, evidencias]
 fecha-creacion: 2026-03-15
 ---
 
@@ -304,4 +304,4 @@ Confirmar
 
 *Fecha de creación: 2024-03-12*  
 *Última actualización: 2026-03-15*
-*Tags: #coachrun #flujo #ejecucion #atleta #cronometro*
+*Tags: #coach360 #flujo #ejecucion #atleta #cronometro*
