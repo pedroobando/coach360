@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, fundamentos, idea, concepto, vision]
 fecha-creacion: 2026-03-15
 ---
@@ -64,10 +64,10 @@ Funciona bajo un modelo de negocio P2P (peer-to-peer):
    - Todo en una sola app con [[Calendario Unificado]]
    - De diferentes creadores simultáneamente
 
-2. **Independencia de Planes**
-   - [[Tipos de Plan - Grupal vs Individual|Plan grupal]] ≠ [[Tipos de Plan - Grupal vs Individual|plan individual]]
-   - Uno es masivo, otro es personalizado
-   - Pero ambos pueden coexistir para el mismo objetivo
+2. **Plan = Producto Digital**
+   - Un plan es simplemente un producto en el marketplace
+   - Se crea, se publica, se vende
+   - Sin distinción de tipo
 
 3. **Democratización del Deporte**
    - [[Cronómetro Nativo]] para personas sin reloj GPS
@@ -87,13 +87,9 @@ Funciona bajo un modelo de negocio P2P (peer-to-peer):
 
 ---
 
-## 📱 Tipos de Planes
+## 📱 Categorías de Planes
 
-### Por Tipo (Destinatario)
-- [[Tipos de Plan - Grupal vs Individual|Grupal]] - Varios atletas, sincronizado
-- [[Tipos de Plan - Grupal vs Individual|Individual]] - Un atleta, exclusivo
-
-### Por Clase (Contenido)
+### Por Categoría (Contenido)
 - [[Clases de Plan - Entrenamiento|Entrenamiento]] - Ejercicio físico
 - [[Clases de Plan - Nutrición|Nutrición]] - Alimentación
 
@@ -168,5 +164,5 @@ Ejemplos futuros:
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*  
+*Última actualización: 2026-03-18*  
 *Tags: #coach360 #idea #concepto #marketplace #vision #persona*

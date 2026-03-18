@@ -4,10 +4,10 @@ import { ProviderMain } from '@/components';
 
 export const metadata: Metadata = {
   title: {
-    template: '%s - Restaurant',
-    default: 'Inicio - Restaurant',
+    template: '%s - Coach360',
+    default: 'Inicio - Coach360',
   },
-  description: 'La Vista tr',
+  description: 'Coach360 - Plataforma de entrenamiento y nutrición deportiva',
 };
 
 export default function RootLayout({

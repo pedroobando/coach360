@@ -2,96 +2,174 @@
 title: ÍNDICE - Entidades de Base de Datos
 description: Lista completa de todas las entidades del sistema Coach360
 tags: [coach360, database, index, entities]
-date: 2026-03-15
+date: 2026-03-18
 ---
 
 # ÍNDICE - Entidades de Base de Datos
 
-> [!info] Sistema Coach360
+> [!info] Sistema Coach360 - Marketplace P2P
 > Documentación completa de todas las entidades de la base de datos.
+> **Modelo unificado: Persona** (no existen Coach ni Atleta como entidades separadas)
 
 ---
 
 ## 📊 Resumen
 
-**Total de Entidades:** 13
+**Total de Entidades:** 26
 
 ### Categorías:
-- **Core (4):** Plan, Week, Day, Block
-- **Entrenamiento (3):** TrainingPlan, TrainingActivity, TrainingBlockActivity
-- **Nutrición (3):** NutritionPlan, NutritionActivity, NutritionBlockActivity
-- **Actores (3):** Coach, CoachSocialNetwork, Atleta
+
+| Categoría | Entidades | Cantidad |
+|-----------|-----------|----------|
+| **Autenticación** | users, sessions, accounts, verifications | 4 |
+| **Personas** | persons, personCertifications, personSpecializations, personSocialNetworks | 4 |
+| **Planes Core** | plans, planSubscriptions, weeks, days, blocks | 5 |
+| **Entrenamiento** | trainingPlans, trainingActivities, trainingBlockActivities | 3 |
+| **Nutrición** | nutritionPlans, nutritionActivities, nutritionBlockActivities | 3 |
+| **Marketplace** | planPurchases, planExecutions, paymentReceipts, reviews | 4 |
+| **Pagos** | countries, banks, bankAccounts | 3 |
 
 ---
 
-## 🎯 Entidades Core (Compartidas)
+## 🔐 Autenticación (Better Auth)
 
-Entidades base utilizadas tanto por planes de entrenamiento como de nutrición.
+Entidades del sistema de autenticación.
+
+| Entidad | Descripción | Relaciones |
+|---------|-------------|------------|
+| [[User-DB-Fields|users]] | Usuario del sistema | 1:N sessions, accounts, persons |
+| [[Session-DB-Fields|sessions]] | Sesiones activas | N:1 users |
+| [[Account-DB-Fields|accounts]] | Cuentas OAuth/password | N:1 users |
+| [[Verification-DB-Fields|verifications]] | Tokens de verificación | Independiente |
+
+---
+
+## 👤 Personas (Marketplace)
+
+**Entidad unificada** - Cualquier Persona puede ser creador y/o consumidor.
+
+| Entidad | Descripción | Relaciones |
+|---------|-------------|------------|
+| [[Person-DB-Fields|persons]] | **Entidad principal** | 1:1 users, 1:N certificaciones, especializaciones, redes, planes, compras, reviews |
+| [[PersonCertification-DB-Fields|personCertifications]] | Certificaciones deportivas | N:1 persons |
+| [[PersonSpecialization-DB-Fields|personSpecializations]] | Especialidades por disciplina | N:1 persons |
+| [[PersonSocialNetwork-DB-Fields|personSocialNetworks]] | Redes sociales | N:1 persons |
+
+### Flujo de Persona:
+
+```
+Person (1) ──┬── CREA ──▶ Plan (N) ──▶ TrainingPlan/NutritionPlan
+             │
+             ├── COMPRA ──▶ PlanPurchase (N) ──▶ PlanExecution
+             │                              └── PaymentReceipt
+             │                              └── Review
+             │
+             └── TIENE ──▶ Certificaciones (N)
+                          Especializaciones (N)
+                          Redes Sociales (N)
+```
+
+---
+
+## 📋 Planes Core
+
+Entidades base para cualquier tipo de plan.
 
 | Entidad | Descripción | Jerarquía |
 |---------|-------------|-----------|
-| [[Plan-DB-Fields\|Plan]] | Cabecera base de cualquier plan | **Raíz** |
-| [[Week-DB-Fields\|Week]] | Agrupa 7 días | Plan → **Week** |
-| [[Day-DB-Fields\|Day]] | Día específico del plan | Week → **Day** |
-| [[Block-DB-Fields\|Block]] | Bloque de actividades | Day → **Block** |
+| [[Plan-DB-Fields|plans]] | Cabecera base de cualquier plan | **Raíz** |
+| [[PlanSubscription-DB-Fields|planSubscriptions]] | Suscripciones (DEPRECATED) | Plan → **planSubscriptions** |
+| [[Week-DB-Fields|weeks]] | Agrupa 7 días | Plan → **Week** |
+| [[Day-DB-Fields|days]] | Día específico del plan | Week → **Day** |
+| [[Block-DB-Fields|blocks]] | Bloque de actividades | Day → **Block** |
+
+### Jerarquía de Plan:
+
+```
+Plan (1)
+├── planCategory: 'training' | 'nutrition'
+├── status: 'draft' | 'active' | 'archived'
+│
+├── TrainingPlan (1:1) ── SI planCategory = 'training'
+│   └── Week (N)
+│       └── Day (N)
+│           └── Block (N)
+│               └── TrainingBlockActivity (N)
+│
+└── NutritionPlan (1:1) ── SI planCategory = 'nutrition'
+    └── Week (N)
+        └── Day (N)
+            └── Block (N)
+                └── NutritionBlockActivity (N)
+```
 
 ---
 
-## 🏃 Entidades de Entrenamiento
+## 🏃 Entrenamiento
 
 Especialización para planes deportivos y físicos.
 
 | Entidad | Descripción | Jerarquía |
 |---------|-------------|-----------|
-| [[TrainingPlan-DB-Fields\|TrainingPlan]] | Extensión de Plan | Plan → **TrainingPlan** |
-| [[TrainingActivity-DB-Fields\|TrainingActivity]] | Catálogo de ejercicios | Coach → **TrainingActivity** |
-| [[TrainingBlockActivity-DB-Fields\|TrainingBlockActivity]] | Instancia en bloque | Block → **TrainingBlockActivity** → TrainingActivity |
-
-### Flujo de Entrenamiento:
-```
-Coach crea:
-├── TrainingActivity (catálogo)
-└── Plan (planCategory = training)
-    └── TrainingPlan (extensión)
-        └── Week → Day → Block
-            └── TrainingBlockActivity
-                └── TrainingActivity (del catálogo)
-```
+| [[TrainingPlan-DB-Fields|trainingPlans]] | Extensión de Plan | Plan → **TrainingPlan** |
+| [[TrainingActivity-DB-Fields|trainingActivities]] | Catálogo de ejercicios | Person → **TrainingActivity** |
+| [[TrainingBlockActivity-DB-Fields|trainingBlockActivities]] | Instancia en bloque | Block → **TrainingBlockActivity** → TrainingActivity |
 
 ---
 
-## 🥗 Entidades de Nutrición
+## 🥗 Nutrición
 
 Especialización para planes alimenticios.
 
 | Entidad | Descripción | Jerarquía |
 |---------|-------------|-----------|
-| [[NutritionPlan-DB-Fields\|NutritionPlan]] | Extensión de Plan | Plan → **NutritionPlan** |
-| [[NutritionActivity-DB-Fields\|NutritionActivity]] | Catálogo de alimentos | Coach → **NutritionActivity** |
-| [[NutritionBlockActivity-DB-Fields\|NutritionBlockActivity]] | Instancia en bloque | Block → **NutritionBlockActivity** → NutritionActivity |
+| [[NutritionPlan-DB-Fields|nutritionPlans]] | Extensión de Plan | Plan → **NutritionPlan** |
+| [[NutritionActivity-DB-Fields|nutritionActivities]] | Catálogo de alimentos | Person → **NutritionActivity** |
+| [[NutritionBlockActivity-DB-Fields|nutritionBlockActivities]] | Instancia en bloque | Block → **NutritionBlockActivity** → NutritionActivity |
 
-### Flujo de Nutrición:
+---
+
+## 🛒 Marketplace
+
+Entidades para el modelo de compra y calificación.
+
+| Entidad | Descripción | Relaciones |
+|---------|-------------|------------|
+| [[PlanPurchase-DB-Fields|planPurchases]] | Compra de un plan | N:1 persons, N:1 plans, 1:1 paymentReceipts, 1:N executions, 0:1 reviews |
+| [[PlanExecution-DB-Fields|planExecutions]] | Seguimiento de ejecución | N:1 planPurchases |
+| [[PaymentReceipt-DB-Fields|paymentReceipts]] | Comprobante de pago | N:1 persons, N:1 plans |
+| [[Review-DB-Fields|reviews]] | Calificación 1-5 estrellas | N:1 plans, N:1 persons, N:1 planPurchases |
+
+### Flujo de Compra:
+
 ```
-Coach crea:
-├── NutritionActivity (catálogo)
-└── Plan (planCategory = nutrition)
-    └── NutritionPlan (extensión)
-        └── Week → Day → Block
-            └── NutritionBlockActivity
-                └── NutritionActivity (del catálogo)
+Person (comprador)
+    │
+    └──▶ PlanPurchase
+              │
+              ├── status: 'pending' | 'verified' | 'rejected'
+              │
+              ├──▶ PaymentReceipt (si es pago)
+              │         └── status: 'pending' | 'verified' | 'rejected'
+              │
+              ├──▶ PlanExecution
+              │         └── status: 'not_started' | 'in_progress' | 'completed' | 'abandoned'
+              │
+              └──▶ Review (opcional, al finalizar)
+                        └── rating: 1-5 estrellas
 ```
 
 ---
 
-## 👥 Entidades de Actores
+## 💳 Pagos
 
-Usuarios del sistema: coaches y atletas.
+Entidades para gestión de pagos y transferencias.
 
 | Entidad | Descripción | Relaciones |
 |---------|-------------|------------|
-| [[Coach-DB-Fields\|Coach]] | Creador de planes | Crea Plan, TrainingActivity, NutritionActivity |
-| [[CoachSocialNetwork-DB-Fields\|CoachSocialNetwork]] | Redes sociales del coach | Coach → N redes |
-| [[Atleta-DB-Fields\|Atleta]] | Suscriptor de planes | Recibe y ejecuta planes |
+| [[Country-DB-Fields|countries]] | Países disponibles | 1:N banks |
+| [[Bank-DB-Fields|banks]] | Bancos por país | N:1 countries, 1:N bankAccounts |
+| [[BankAccount-DB-Fields|bankAccounts]] | Cuentas bancarias | N:1 banks |
 
 ---
 
@@ -100,37 +178,34 @@ Usuarios del sistema: coaches y atletas.
 ```
 SISTEMA COACH360
 │
-├── ACTORES
-│   ├── Coach
-│   │   ├── CoachSocialNetwork (N)
-│   │   ├── TrainingActivity (N) [catálogo]
-│   │   └── Plan (N)
-│   │       ├── planCategory = "training"
-│   │       │   └── TrainingPlan (1)
-│   │       │       └── Week (N)
-│   │       │           └── Day (N)
-│   │       │               └── Block (N)
-│   │       │                   └── TrainingBlockActivity (N)
-│   │       │                       └── TrainingActivity
-│   │       │
-│   │       └── planCategory = "nutrition"
-│   │           └── NutritionPlan (1)
-│   │               └── Week (N)
-│   │                   └── Day (N)
-│   │                       └── Block (N)
-│   │                           └── NutritionBlockActivity (N)
-│   │                               └── NutritionActivity
-│   │
-│   └── Atleta
-│       └── Suscripción a Plan (N)
-│           ├── TrainingBlockActivity (ejecución)
-│           └── NutritionBlockActivity (registro)
+├── AUTENTICACIÓN (Better Auth)
+│   ├── users
+│   ├── sessions
+│   ├── accounts
+│   └── verifications
 │
-└── CORE (compartido)
-    ├── Plan
-    ├── Week
-    ├── Day
-    └── Block
+├── PERSONAS (Marketplace P2P)
+│   └── persons
+│       ├── personCertifications (N)
+│       ├── personSpecializations (N)
+│       ├── personSocialNetworks (N)
+│       │
+│       ├── CREA ──▶ plans (N)
+│       │              ├── trainingPlans (1:1)
+│       │              │   └── weeks → days → blocks → trainingBlockActivities
+│       │              │
+│       │              └── nutritionPlans (1:1)
+│       │                  └── weeks → days → blocks → nutritionBlockActivities
+│       │
+│       └── COMPRA ──▶ planPurchases (N)
+│                        ├── paymentReceipts (1:1)
+│                        ├── planExecutions (1:N)
+│                        └── reviews (0:1)
+│
+└── PAGOS
+    ├── countries
+    ├── banks
+    └── bankAccounts
 ```
 
 ---
@@ -141,78 +216,54 @@ SISTEMA COACH360
 
 | Entidad Padre | Entidad Hijo | Descripción |
 |---------------|--------------|-------------|
-| Coach | Plan | Un coach crea muchos planes |
-| Coach | TrainingActivity | Un coach tiene un catálogo de ejercicios |
-| Coach | NutritionActivity | Un coach tiene un catálogo de alimentos |
-| Coach | CoachSocialNetwork | Un coach tiene varias redes sociales |
-| Plan | Week | Un plan tiene varias semanas |
-| Week | Day | Una semana tiene 7 días |
-| Day | Block | Un día tiene varios bloques |
-| Block | TrainingBlockActivity | Un bloque tiene varias actividades |
-| Block | NutritionBlockActivity | Un bloque tiene varios alimentos |
+| users | persons | Un usuario tiene un perfil de persona |
+| users | sessions | Un usuario tiene múltiples sesiones |
+| users | accounts | Un usuario tiene múltiples cuentas auth |
+| persons | personCertifications | Una persona tiene múltiples certificaciones |
+| persons | personSpecializations | Una persona tiene múltiples especializaciones |
+| persons | personSocialNetworks | Una persona tiene múltiples redes sociales |
+| persons | plans | Una persona crea múltiples planes |
+| persons | trainingActivities | Una persona tiene un catálogo de ejercicios |
+| persons | nutritionActivities | Una persona tiene un catálogo de alimentos |
+| persons | planPurchases | Una persona compra múltiples planes |
+| persons | reviews | Una persona califica múltiples planes |
+| plans | weeks | Un plan tiene múltiples semanas |
+| weeks | days | Una semana tiene 7 días |
+| days | blocks | Un día tiene múltiples bloques |
+| blocks | trainingBlockActivities | Un bloque tiene múltiples actividades de entrenamiento |
+| blocks | nutritionBlockActivities | Un bloque tiene múltiples actividades de nutrición |
+| countries | banks | Un país tiene múltiples bancos |
+| banks | bankAccounts | Un banco tiene múltiples cuentas |
 
 ### Relaciones 1:1 (Uno a Uno)
 
 | Entidad A | Entidad B | Descripción |
 |-----------|-----------|-------------|
-| Plan | TrainingPlan | Extensión específica |
-| Plan | NutritionPlan | Extensión específica |
-
-### Relaciones N:1 (Muchos a Uno)
-
-| Entidad Hijo | Entidad Padre | Descripción |
-|--------------|---------------|-------------|
-| TrainingBlockActivity | TrainingActivity | Muchas instancias usan el mismo ejercicio del catálogo |
-| NutritionBlockActivity | NutritionActivity | Muchas instancias usan el mismo alimento del catálogo |
-
----
-
-## 📋 Resumen por Entidad
-
-### Core (4 entidades)
-- **13 campos** en total
-- **Plan:** 14 campos
-- **Week:** 5 campos
-- **Day:** 5 campos
-- **Block:** 6 campos
-
-### Entrenamiento (3 entidades)
-- **21 campos** en total
-- **TrainingPlan:** 3 campos
-- **TrainingActivity:** 6 campos
-- **TrainingBlockActivity:** 9 campos
-
-### Nutrición (3 entidades)
-- **29 campos** en total
-- **NutritionPlan:** 7 campos
-- **NutritionActivity:** 6 campos
-- **NutritionBlockActivity:** 12 campos
-
-### Actores (3 entidades)
-- **30 campos** en total
-- **Coach:** 14 campos
-- **CoachSocialNetwork:** 4 campos
-- **Atleta:** 12 campos
-
-**Total: 93 campos en todo el sistema**
+| users | persons | Un usuario tiene un perfil de persona |
+| plans | trainingPlans | Extensión específica para entrenamiento |
+| plans | nutritionPlans | Extensión específica para nutrición |
+| planPurchases | paymentReceipts | Una compra tiene un comprobante |
+| planPurchases | reviews | Una compra puede tener una calificación |
 
 ---
 
 ## 🔗 Navegación por Categoría
 
 ### Por Funcionalidad
+- **Autenticación:** [[User-DB-Fields]], [[Session-DB-Fields]], [[Account-DB-Fields]], [[Verification-DB-Fields]]
+- **Perfil de Persona:** [[Person-DB-Fields]], [[PersonCertification-DB-Fields]], [[PersonSpecialization-DB-Fields]], [[PersonSocialNetwork-DB-Fields]]
 - **Crear Plan:** [[Plan-DB-Fields]], [[TrainingPlan-DB-Fields]], [[NutritionPlan-DB-Fields]]
-- **Definir Semanas:** [[Week-DB-Fields]], [[Day-DB-Fields]]
-- **Configurar Contenido:** [[Block-DB-Fields]]
-- **Catálogo Coach:** [[TrainingActivity-DB-Fields]], [[NutritionActivity-DB-Fields]]
-- **Instancias:** [[TrainingBlockActivity-DB-Fields]], [[NutritionBlockActivity-DB-Fields]]
-- **Usuarios:** [[Coach-DB-Fields]], [[Atleta-DB-Fields]], [[CoachSocialNetwork-DB-Fields]]
+- **Estructura de Plan:** [[Week-DB-Fields]], [[Day-DB-Fields]], [[Block-DB-Fields]]
+- **Catálogos:** [[TrainingActivity-DB-Fields]], [[NutritionActivity-DB-Fields]]
+- **Marketplace:** [[PlanPurchase-DB-Fields]], [[PlanExecution-DB-Fields]], [[PaymentReceipt-DB-Fields]], [[Review-DB-Fields]]
+- **Pagos:** [[Country-DB-Fields]], [[Bank-DB-Fields]], [[BankAccount-DB-Fields]]
 
 ### Por Rol
-- **Coach:** [[Coach-DB-Fields]] → [[Plan-DB-Fields]] → [[TrainingActivity-DB-Fields]]/[[NutritionActivity-DB-Fields]]
-- **Atleta:** [[Atleta-DB-Fields]] → Ver planes → Ejecutar [[TrainingBlockActivity-DB-Fields]]/[[NutritionBlockActivity-DB-Fields]]
+- **Persona como Creador:** [[Person-DB-Fields]] → [[Plan-DB-Fields]] → [[TrainingActivity-DB-Fields]]/[[NutritionActivity-DB-Fields]]
+- **Persona como Consumidor:** [[Person-DB-Fields]] → [[PlanPurchase-DB-Fields]] → [[PlanExecution-DB-Fields]]
 
 ---
 
-*Última actualización: 2026-03-15*  
-*Total de entidades documentadas: 13*
+*Última actualización: 2026-03-18*
+*Total de entidades documentadas: 26*
+*Modelo: Marketplace P2P - Persona unificada*

@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, monetizacion, precios, comisiones, onlyfans, negocio]
 fecha-creacion: 2026-03-15
 ---
@@ -18,7 +18,7 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 |----------|---------------------|
 | **Creador** | [[Persona]] (cualquiera con conocimiento deportivo) |
 | **Consumidor** | [[Persona]] (cualquiera que busca planes) |
-| **Contenido** | [[Estructura del Plan\|Planes de entrenamiento/nutrición]] |
+| **Contenido** | [[Estructura del Plan|Planes de entrenamiento/nutrición]] |
 | **Pago** | Suscripción mensual |
 | **Precio** | El creador lo fija ($4.99-$49.99) |
 | **Comisión** | 20% plataforma / 80% creador |
@@ -32,8 +32,8 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 
 **Comisión Fija**: **20%** de cada suscripción
 
-| Precio Plan | Ingreso Coach | Ingreso App |
-|-------------|---------------|-------------|
+| Precio Plan | Ingreso Creador | Ingreso App |
+|-------------|-----------------|-------------|
 | $4.99 | $3.99 | $1.00 |
 | $9.99 | $7.99 | $2.00 |
 | $19.99 | $15.99 | $4.00 |
@@ -41,8 +41,8 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 | $49.99 | $39.99 | $10.00 |
 
 **Ejemplo de Escalabilidad:**
-- 1,000 atletas × $9.99 promedio × 20% = **$1,998/mes**
-- 10,000 atletas × $9.99 promedio × 20% = **$19,980/mes**
+- 1,000 compradores × $9.99 promedio × 20% = **$1,998/mes**
+- 10,000 compradores × $9.99 promedio × 20% = **$19,980/mes**
 
 ### Para el Creador
 
@@ -66,22 +66,22 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 
 ### Precio Mínimo
 - **$4.99/mes**
-- Para coaches principiantes o planes básicos
-- Accesible para atletas con presupuesto limitado
+- Para creadores principiantes o planes básicos
+- Accesible para compradores con presupuesto limitado
 
 ### Precio Máximo
 - **$49.99/mes**
-- Para coaches de élite o planes premium
+- Para creadores de élite o planes premium
 - Incluye seguimiento personalizado intensivo
 
 ### Precios Sugeridos por Nicho
 
-| Tipo de Plan | Precio Sugerido | Justificación |
+| Nivel | Precio Sugerido | Justificación |
 |--------------|-----------------|---------------|
 | Principiantes | $4.99-$9.99 | Volumen alto, fidelización |
 | Intermedios | $9.99-$19.99 | Equilibrio calidad/precio |
 | Avanzados | $19.99-$29.99 | Especialización requerida |
-| Elite/Personal | $29.99-$49.99 | Atención 1-a-1 intensiva |
+| Elite | $29.99-$49.99 | Atención intensiva |
 
 ---
 
@@ -97,7 +97,7 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 | Aspecto | Plan Gratis | Plan Pago |
 |---------|-------------|-----------|
 | **Duración máxima** | 2 semanas | Indefinida |
-| **Suscriptores máximos** | 30 | Ilimitado |
+| **Compradores máximos** | 30 | Ilimitado |
 | **Planes máximos** | 5 por persona | Ilimitado |
 | **Cronómetro** | ✅ Sí | ✅ Sí |
 | **Evidencias** | ❌ No | ✅ Sí |
@@ -106,8 +106,7 @@ Coach360 opera como un marketplace deportivo peer-to-peer donde cualquier person
 | **Soporte** | ❌ No | ✅ Sí |
 
 ### Reglas Importantes
-- **Solo planes grupales** pueden ser gratuitos
-- **Planes individuales siempre son pagos**
+- Los planes gratuitos tienen limitaciones de duración
 - La persona decide cuáles son gratis vs pagos
 
 ---
@@ -132,11 +131,11 @@ Consumidor paga → App Coach360 (procesador de pagos)
 ### Opción B: Directa (No Recomendada)
 
 ```
-Atleta paga directo al Coach → Coach paga 20% a la app después
+Comprador paga directo al Creador → Creador paga 20% a la app después
 ```
 
 **Desventajas:**
-- Riesgo de fraude para el atleta
+- Riesgo de fraude para el comprador
 - Difícil de cobrar la comisión
 - Sin protección al consumidor
 
@@ -162,7 +161,7 @@ Atleta paga directo al Coach → Coach paga 20% a la app después
 
 ### 1. Embudo de Conversión
 ```
-Plan Gratis (2 semanas, 30 suscriptores) 
+Plan Gratis (2 semanas, 30 compradores) 
     ↓ 70% conversión
 Plan Básico $9.99 (primer mes)
     ↓ 50% retención
@@ -207,5 +206,5 @@ Plan Avanzado $19.99 (upgrade)
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*  
+*Última actualización: 2026-03-18*  
 *Tags: #coach360 #monetizacion #marketplace #precios #comisiones #negocio #p2p*

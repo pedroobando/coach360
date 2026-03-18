@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, planes, gratuitos, limitaciones, freemium, conversion]
 fecha-creacion: 2026-03-15
 ---
@@ -13,50 +13,43 @@ fecha-creacion: 2026-03-15
 ## 📋 Definición
 
 Coach360 ofrece **planes gratuitos limitados** como estrategia de "freemium":
-- Permite a los [[Coach|coaches]] demostrar su valor
-- Permite a los [[Atleta|atletas]] probar antes de pagar
+- Permite a los [[Persona|creadores]] demostrar su valor
+- Permite a los [[Persona|compradores]] probar antes de pagar
 - Genera confianza y conversión a planes pagos
 
 ---
 
 ## 🆓 Planes Gratuitos
 
-### Solo Planes Grupales
-
-**Regla importante:** Solo los [[Tipos de Plan - Grupal vs Individual|planes grupales]] pueden ser gratuitos.
-
-**Los planes individuales siempre son de pago.**
-
-### Limitaciones de Planes Gratuitos
+### Limitaciones
 
 | Aspecto | Límite | Notas |
 |---------|--------|-------|
 | **Duración máxima** | 2 semanas | No se extiende |
-| **Atletas máximos** | 30 | Por plan gratis |
-| **Planes máximos** | 5 | Por coach simultáneos |
+| **Compradores máximos** | 30 | Por plan gratis |
+| **Planes máximos** | 5 | Por persona simultáneos |
 
 ### Funcionalidades Incluidas
 
 | Funcionalidad | Plan Gratis | Plan Pago |
 |---------------|-------------|-----------|
-| [[Cronómetro Nativo\|Cronómetro]] | ✅ Sí | ✅ Sí |
+| [[Cronómetro Nativo|Cronómetro]] | ✅ Sí | ✅ Sí |
 | Estructura del plan | ✅ Sí | ✅ Sí |
-| [[Calendario Unificado\|Calendario]] | ✅ Sí | ✅ Sí |
+| [[Calendario Unificado|Calendario]] | ✅ Sí | ✅ Sí |
 | Evidencias fotos/videos | ❌ No | ✅ Sí |
-| Feedback del coach | ❌ No | ✅ Sí |
-| [[Flujo 5 - Coach revisión Diaria\|Seguimiento diario]] | ❌ No | ✅ Sí |
-| [[Flujo 4 - Coach revisa Semana\|Revisión semanal]] | ❌ No | ✅ Sí |
-| [[Sistema de Calificaciones\|Calificaciones]] | ❌ No | ✅ Sí |
+| Feedback del creador | ❌ No | ✅ Sí |
+| [[Flujo 5 - Persona revisión Diaria|Seguimiento diario]] | ❌ No | ✅ Sí |
+| [[Flujo 4 - Persona revisa Semana|Revisión semanal]] | ❌ No | ✅ Sí |
+| [[Sistema de Calificaciones|Calificaciones]] | ❌ No | ✅ Sí |
 | Soporte/Atención | ❌ No | ✅ Sí |
 
 ### Ejemplo de Plan Gratuito
 
 ```
 TÍTULO: "Prueba 10k - 2 semanas"
-COACH: Carlos Méndez
-TIPO: Grupal
-ATLETAS: 30 (máximo)
+CREADOR: Carlos Méndez
 DURACIÓN: 2 semanas
+COMPRADORES: 30 (máximo)
 PRECIO: GRATIS
 
 FUNCIONALIDADES:
@@ -64,10 +57,10 @@ FUNCIONALIDADES:
 ✅ Plan estructurado
 ✅ Calendario unificado
 ❌ Sin subir fotos
-❌ Sin feedback del coach
+❌ Sin feedback del creador
 ❌ Sin seguimiento
 
-OBJETIVO: Convertir atletas al plan completo de 8 semanas ($19.99)
+OBJETIVO: Convertir compradores al plan completo de 8 semanas ($19.99)
 ```
 
 ---
@@ -78,17 +71,17 @@ OBJETIVO: Convertir atletas al plan completo de 8 semanas ($19.99)
 
 | Aspecto | Plan Pago | Notas |
 |---------|-----------|-------|
-| **Precio** | $4.99 - $49.99 | Coach decide |
-| **Duración** | Indefinida | Coach decide |
-| **Atletas** | Ilimitado | Sin restricción |
-| **Planes por coach** | Ilimitado | Sin restricción |
+| **Precio** | $4.99 - $49.99 | Creador decide |
+| **Duración** | Indefinida | Creador decide |
+| **Compradores** | Ilimitado | Sin restricción |
+| **Planes por persona** | Ilimitado | Sin restricción |
 
 ### Funcionalidades Completas
 
 Todas las funcionalidades disponibles:
 - ✅ Cronómetro nativo
 - ✅ Evidencias fotos/videos
-- ✅ Feedback del coach
+- ✅ Feedback del creador
 - ✅ Seguimiento diario
 - ✅ Revisión semanal
 - ✅ Calificaciones y reviews
@@ -102,9 +95,9 @@ Todas las funcionalidades disponibles:
 ### Embudo de Conversión
 
 ```
-ATLETA DESCUBRE COACH
+COMPRADOR DESCUBRE CREADOR
         ↓
-SE UNE A PLAN GRATIS (2 semanas, 30 atletas)
+SE UNE A PLAN GRATIS (2 semanas, 30 compradores)
         ↓
 70% → CONTINÚA EN PLAN PAGO
         ↓
@@ -113,12 +106,12 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 
 ### Estrategias de Conversión
 
-**Para Coaches:**
+**Para Creadores:**
 
 1. **Plan gratuito como demo**
    - Diseñar específicamente para mostrar valor
    - Incluir sesiones de alta calidad
-   - Dejar atletas queriendo más
+   - Dejar compradores queriendo más
 
 2. **Upgrade suave**
    - Semana 2: "¿Te gustó? El plan completo es de 12 semanas"
@@ -128,7 +121,7 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 3. **Resultados visibles**
    - Mostrar progreso en 2 semanas
    - Comparar con plan completo
-   - Testimonios de atletas que hicieron upgrade
+   - Testimonios de compradores que hicieron upgrade
 
 4. **Escasez**
    - "Solo 5 cupos en el plan completo"
@@ -140,68 +133,67 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 
 ### Meta de Conversión
 
-- **Objetivo:** 70% de atletas en plan gratis se convierten a pago
+- **Objetivo:** 70% de compradores en plan gratis se convierten a pago
 - **Benchmark:** 60% es aceptable, 80% es excelente
 
 ### Factores que Afectan Conversión
 
 **Alta conversión:**
 - ✅ Plan gratuito bien diseñado
-- ✅ Coach comunicativo (aunque sea limitado)
-- ✅ Atleta ve resultados en 2 semanas
+- ✅ Creador comunicativo (aunque sea limitado)
+- ✅ Comprador ve resultados en 2 semanas
 - ✅ Precio accesible ($9.99-$14.99)
 
 **Baja conversión:**
 - ❌ Plan gratuito desorganizado
-- ❌ Coach invisible (sin feedback)
-- ❌ Atleta no ve valor diferencial
+- ❌ Creador invisible (sin feedback)
+- ❌ Comprador no ve valor diferencial
 - ❌ Precio muy alto vs competencia
 
 ---
 
 ## 🎯 Casos de Uso
 
-### Caso 1: Coach Nuevo
+### Caso 1: Creador Nuevo
 
 **Estrategia:**
 - Crear 3 planes gratuitos diferentes
-- Atraer 30 atletas por plan (90 total)
-- Convertir 70% a pago = 63 atletas pagando
+- Atraer 30 compradores por plan (90 total)
+- Convertir 70% a pago = 63 compradores pagando
 - Ingreso: 63 × $9.99 × 80% = $503.50/mes
 
-### Caso 2: Coach Establecido
+### Caso 2: Creador Establecido
 
 **Estrategia:**
 - Mantener 1 plan gratuito siempre activo
 - Usar como "embudo de entrada"
 - Plan pago principal: $19.99
-- 30 atletas gratis → 21 pagan = $335.83/mes solo de conversión
+- 30 compradores gratis → 21 pagan = $335.83/mes solo de conversión
 
-### Caso 3: Coach Elite
+### Caso 3: Creador Elite
 
 **Estrategia:**
 - No ofrecer planes gratuitos
 - Marca premium desde inicio
 - Precio: $39.99
-- Menos atletas pero mayor ingreso por atleta
+- Menos compradores pero mayor ingreso por comprador
 
 ---
 
 ## 🚨 Políticas y Reglas
 
-### Para Coaches
+### Para Creadores
 
 **Pueden:**
 - Tener hasta 5 planes gratuitos simultáneos
 - Decidir qué planes son gratis vs pagos
-- Cambiar plan de gratis a pago (no afecta atletas actuales)
+- Cambiar plan de gratis a pago (no afecta compradores actuales)
 
 **No pueden:**
-- Tener más de 30 atletas en un plan gratis
+- Tener más de 30 compradores en un plan gratis
 - Extender plan gratis más de 2 semanas
-- Hacer planes individuales gratuitos
 
-### Para Atletas
+### Para Compradores
 
 **Pueden:**
 - Unirse a planes gratuitos sin tarjeta de crédito
@@ -211,7 +203,7 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 **No pueden:**
 - Quedarse en plan gratis más de 2 semanas
 - Subir evidencias o recibir feedback
-- Acceder a seguimiento del coach
+- Acceder a seguimiento del creador
 
 ---
 
@@ -225,32 +217,32 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 
 ### Comunicación
 
-- Aunque feedback formal no está incluido, el coach puede:
-  - Enviar mensaje de bienvenida
-  - Recordatorio de objetivo del plan
-  - Mensaje de upgrade al final
+- Aunque feedback formal no está incluido, el creador puede:
+   - Enviar mensaje de bienvenida
+   - Recordatorio de objetivo del plan
+   - Mensaje de upgrade al final
 
 ### Precio de Upgrade
 
 - Ofrecer descuento especial:
-  - "25% off primer mes si te unes hoy"
-  - "3 meses por precio de 2"
+   - "25% off primer mes si te unes hoy"
+   - "3 meses por precio de 2"
 
 ---
 
 ## 📈 Métricas de Éxito
 
-### Para el Coach
+### Para el Creador
 
 - **Tasa de conversión:** % de gratis a pago
 - **Tiempo de conversión:** Días promedio para convertir
-- **LTV (Lifetime Value):** Ingreso total por atleta convertido
-- **CAC (Customer Acquisition Cost):** Costo de atraer atleta gratis
+- **LTV (Lifetime Value):** Ingreso total por comprador convertido
+- **CAC (Customer Acquisition Cost):** Costo de atraer comprador gratis
 
 ### Para la App
 
 - **Total planes gratuitos activos**
-- **Total atletas en planes gratis**
+- **Total compradores en planes gratis**
 - **Tasa de conversión global**
 - **Ingresos generados por conversión**
 
@@ -259,11 +251,11 @@ CONVIERTE A SUSCRIPTOR MENSUAL ($9.99-$19.99)
 ## 🔗 Navegación
 
 **Anterior:** [[Precios y Comisiones]]  
-**Siguiente:** [[Flujo 1 - Coach crea Plan Grupal]]  
-**Relacionados:** [[Precios y Comisiones]] | [[Tipos de Plan - Grupal vs Individual]] | [[Persona]]
+**Siguiente:** [[Flujo 1 - Persona crea Plan]]  
+**Relacionados:** [[Precios y Comisiones]] | [[Persona]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #planes #gratuitos #limitaciones #freemium #conversion*

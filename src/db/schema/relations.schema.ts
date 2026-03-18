@@ -27,6 +27,17 @@ import { nutritionActivities } from './nutrition-activity.schema';
 import { nutritionBlockActivities } from './nutrition-block-activity.schema';
 
 // ==========================================
+// NEW: Marketplace schemas
+// ==========================================
+import { countries } from './countries.schema';
+import { banks } from './banks.schema';
+import { bankAccounts } from './bank-accounts.schema';
+import { planPurchases } from './plan-purchases.schema';
+import { planExecutions } from './plan-executions.schema';
+import { paymentReceipts } from './payment-receipts.schema';
+import { reviews } from './reviews.schema';
+
+// ==========================================
 // AUTH RELATIONS (Better Auth)
 // ==========================================
 
@@ -66,6 +77,10 @@ export const personsRelations = relations(persons, ({ one, many }) => ({
   trainingActivities: many(trainingActivities),
   nutritionActivities: many(nutritionActivities),
   subscriptions: many(planSubscriptions),
+  // NEW: Marketplace relations
+  purchases: many(planPurchases),
+  paymentReceipts: many(paymentReceipts),
+  reviews: many(reviews),
 }));
 
 export const personCertificationsRelations = relations(personCertifications, ({ one }) => ({
@@ -102,6 +117,10 @@ export const plansRelations = relations(plans, ({ one, many }) => ({
   subscriptions: many(planSubscriptions),
   trainingPlan: one(trainingPlans),
   nutritionPlan: one(nutritionPlans),
+  // NEW: Marketplace relations
+  purchases: many(planPurchases),
+  paymentReceipts: many(paymentReceipts),
+  reviews: many(reviews),
 }));
 
 export const planSubscriptionsRelations = relations(planSubscriptions, ({ one }) => ({
@@ -197,5 +216,85 @@ export const nutritionBlockActivitiesRelations = relations(nutritionBlockActivit
   activity: one(nutritionActivities, {
     fields: [nutritionBlockActivities.nutritionActivityId],
     references: [nutritionActivities.id],
+  }),
+}));
+
+// ==========================================
+// NEW: MARKETPLACE RELATIONS
+// ==========================================
+
+// Countries → Banks
+export const countriesRelations = relations(countries, ({ many }) => ({
+  banks: many(banks),
+}));
+
+// Banks → Country, BankAccounts
+export const banksRelations = relations(banks, ({ one, many }) => ({
+  country: one(countries, {
+    fields: [banks.countryId],
+    references: [countries.id],
+  }),
+  accounts: many(bankAccounts),
+}));
+
+// BankAccounts → Bank
+export const bankAccountsRelations = relations(bankAccounts, ({ one }) => ({
+  bank: one(banks, {
+    fields: [bankAccounts.bankId],
+    references: [banks.id],
+  }),
+}));
+
+// PlanPurchases → Person, Plan, PaymentReceipt, Reviews, Executions
+export const planPurchasesRelations = relations(planPurchases, ({ one, many }) => ({
+  purchaser: one(persons, {
+    fields: [planPurchases.purchaserId],
+    references: [persons.id],
+  }),
+  plan: one(plans, {
+    fields: [planPurchases.planId],
+    references: [plans.id],
+  }),
+  paymentReceipt: one(paymentReceipts, {
+    fields: [planPurchases.paymentReceiptId],
+    references: [paymentReceipts.id],
+  }),
+  executions: many(planExecutions),
+  review: one(reviews),
+}));
+
+// PlanExecutions → PlanPurchase
+export const planExecutionsRelations = relations(planExecutions, ({ one }) => ({
+  purchase: one(planPurchases, {
+    fields: [planExecutions.purchaseId],
+    references: [planPurchases.id],
+  }),
+}));
+
+// PaymentReceipts → User, Plan
+export const paymentReceiptsRelations = relations(paymentReceipts, ({ one }) => ({
+  user: one(persons, {
+    fields: [paymentReceipts.userId],
+    references: [persons.id],
+  }),
+  plan: one(plans, {
+    fields: [paymentReceipts.planId],
+    references: [plans.id],
+  }),
+}));
+
+// Reviews → Plan, Reviewer, Purchase
+export const reviewsRelations = relations(reviews, ({ one }) => ({
+  plan: one(plans, {
+    fields: [reviews.planId],
+    references: [plans.id],
+  }),
+  reviewer: one(persons, {
+    fields: [reviews.reviewerId],
+    references: [persons.id],
+  }),
+  purchase: one(planPurchases, {
+    fields: [reviews.purchaseId],
+    references: [planPurchases.id],
   }),
 }));

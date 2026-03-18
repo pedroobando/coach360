@@ -2,13 +2,13 @@
 title: Plan - Entidad Core
 description: Entidad base que representa un plan de entrenamiento o nutrición
 tags: [coach360, database, plan, entity, core]
-date: 2026-03-15
+date: 2026-03-18
 ---
 
 # Plan (Entidad Core)
 
 > [!info] Entidad Principal
-> Representa la cabecera base de cualquier plan creado por un coach. Puede ser de entrenamiento o nutrición.
+> Representa la cabecera base de cualquier plan creado por una persona. Puede ser de entrenamiento o nutrición.
 
 ## Campos
 
@@ -17,13 +17,12 @@ date: 2026-03-15
 | Campo | Tipo | Descripción | Ejemplo |
 |-------|------|-------------|---------|
 | `id` | UUID | Identificador único del plan | `550e8400-e29b-41d4-a716-446655440100` |
-| `coachId` | UUID | FK al Coach creador | `550e8400-e29b-41d4-a716-446655440001` |
+| `creatorId` | UUID | FK a la Persona creadora | `550e8400-e29b-41d4-a716-446655440001` |
 
 ### Clasificación
 
 | Campo | Tipo | Descripción | Valores |
 |-------|------|-------------|---------|
-| `planType` | Enum | Tipo de plan | `group`, `individual` |
 | `planCategory` | Enum | Categoría del plan | `training`, `nutrition` |
 
 ### Contenido
@@ -71,7 +70,7 @@ date: 2026-03-15
 
 > [!important] Relaciones Principales
 > 
-- **[[Persona|Coach]]** - Persona que creó el plan
+- **[[Persona|Persona]]** - Creadora del plan
 - **[[Week-DB-Fields|Week]]** - Semanas que componen el plan
 - **[[TrainingPlan-DB-Fields|TrainingPlan]]** - Extensión si es entrenamiento
 - **[[NutritionPlan-DB-Fields|NutritionPlan]]** - Extensión si es nutrición
@@ -81,8 +80,7 @@ date: 2026-03-15
 ```json
 {
   "id": "550e8400-e29b-41d4-a716-446655440100",
-  "coachId": "550e8400-e29b-41d4-a716-446655440001",
-  "planType": "individual",
+  "creatorId": "550e8400-e29b-41d4-a716-446655440001",
   "planCategory": "training",
   "title": "Maratón 42k - 12 Semanas",
   "description": "Plan completo para preparar tu primera maratón.",
@@ -115,4 +113,4 @@ Plan (Core)
 
 ---
 
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*

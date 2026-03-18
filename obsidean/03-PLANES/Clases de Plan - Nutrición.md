@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, planes, nutricion, alimentacion, dietas, macros]
 fecha-creacion: 2026-03-15
 ---
@@ -15,7 +15,7 @@ fecha-creacion: 2026-03-15
 Los **Planes de Nutrición** son aquellos enfocados en alimentación, dietas y hábitos alimenticios para optimizar el rendimiento deportivo o alcanzar objetivos corporales.
 
 Pueden ser creados por:
-- [[Coach|Coaches]] con especialidad en nutrición
+- [[Persona|Personas]] con especialidad en nutrición
 - Nutricionistas deportivos registrados
 - Expertos en dietética
 
@@ -56,7 +56,7 @@ PLAN DE NUTRICIÓN
     └── Alimento
 ```
 
-**Nota:** El nutricionista/coach puede:
+**Nota:** El creador puede:
 - Modificar nombres de bloques
 - Agregar bloques (ej: "Pre-entreno", "Post-entreno")
 - Eliminar bloques no necesarios
@@ -70,9 +70,8 @@ PLAN DE NUTRICIÓN
 - **Título:** "Nutrición para Maratón - Mantenimiento"
 - **Objetivo:** Rendimiento deportivo
 - **Duración:** 12 semanas
-- **Tipo:** [[Tipos de Plan - Grupal vs Individual|Individual]]
 - **Precio:** $14.99/mes
-- **Coach/Nutricionista:** María López, Nutricionista Deportiva
+- **Creador:** María López, Nutricionista Deportiva
 
 ### Objetivo Específico
 
@@ -214,7 +213,7 @@ TOTAL SNACK: 100 kcal | P: 15g | C: 8g | G: 0g
 
 ---
 
-## 🔄 Registro del Atleta
+## 🔄 Registro del Comprador
 
 ### Cómo Funciona
 
@@ -246,7 +245,6 @@ MARTES - Desayuno
 | **Check** | Ejecución sí/no | Check por comida |
 | **Evidencias** | Fotos/videos | Fotos de platos (opcional) |
 | **Datos** | Tiempo, distancia, ritmo | Cumplimiento sí/no |
-| **Sincronización** | Sí (plan grupal) | Sí (plan grupal) |
 | **Unidades** | km, min, repeticiones | gramos, ml, kcal |
 
 ---
@@ -286,7 +284,7 @@ Macros: P: 130g | C: 610g | G: 58g
 
 ---
 
-## 🎯 Tips para Coaches/Nutricionistas
+## 🎯 Tips para Creadores
 
 ### Al Crear Planes
 
@@ -296,7 +294,7 @@ Macros: P: 130g | C: 610g | G: 58g
 4. **Presupuesto:** Ofrece opciones económicas y premium
 5. **Preparación:** Indica tiempo de cocción cuando sea relevante
 
-### Al Seguir Atletas
+### Al Seguir Compradores
 
 1. **Revisa checks diarios:** Detecta omisiones temprano
 2. **Pregunta por sensaciones:** Energía, hambre, digestión
@@ -309,10 +307,10 @@ Macros: P: 130g | C: 610g | G: 58g
 
 **Anterior:** [[Clases de Plan - Entrenamiento]]  
 **Siguiente:** [[Disciplinas y Especialidades]]  
-**Relacionados:** [[Unidades de Medida]] | [[Calendario Unificado]] | [[Tipos de Plan - Grupal vs Individual]]
+**Relacionados:** [[Unidades de Medida]] | [[Calendario Unificado]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #planes #nutricion #alimentacion #dietas #macros*

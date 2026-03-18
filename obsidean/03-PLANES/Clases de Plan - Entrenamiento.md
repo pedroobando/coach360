@@ -73,7 +73,6 @@ PLAN DE ENTRENAMIENTO
 - **Título:** "10k Sub-50 Minutos - Plan 8 Semanas"
 - **Disciplina:** Running (10k)
 - **Duración:** 8 semanas
-- **Tipo:** [[Tipos de Plan - Grupal vs Individual|Individual]]
 - **Precio:** $19.99/mes
 
 ### Objetivo
@@ -279,7 +278,7 @@ Bloque: Accesorio
 
 ## 🔗 Navegación
 
-**Anterior:** [[Tipos de Plan - Grupal vs Individual]]  
+**Anterior:** [[Estructura del Plan]]  
 **Siguiente:** [[Clases de Plan - Nutrición]]  
 **Relacionados:** [[Disciplinas y Especialidades]] | [[Unidades de Medida]] | [[Cronómetro Nativo]] | [[Flujo 3 - Atleta ejecuta Sesión]]
 

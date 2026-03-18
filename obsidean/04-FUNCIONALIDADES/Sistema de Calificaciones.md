@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, funcionalidades, calificaciones, estrellas, reviews, reputacion]
 fecha-creacion: 2026-03-15
 ---
@@ -12,9 +12,9 @@ fecha-creacion: 2026-03-15
 
 ## 📋 Definición
 
-El **Sistema de Calificaciones** permite a los [[Atleta|atletas]] calificar los planes que han completado con una escala de **1 a 5 estrellas**, junto con un comentario opcional.
+El **Sistema de Calificaciones** permite a los compradores calificar los planes que han completado con una escala de **1 a 5 estrellas**, junto con un comentario opcional.
 
-Es una herramienta de **transparencia y reputación** que ayuda a otros atletas a elegir coaches.
+Es una herramienta de **transparencia y reputación** que ayuda a otros compradores a elegir planes y creadores.
 
 ---
 
@@ -24,25 +24,25 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 
 | Sin Calificaciones | Con Calificaciones |
 |-------------------|-------------------|
-| Difícil saber si un coach es bueno | Reviews públicas guían la decisión |
-| Coaches sin incentivo de calidad | Competencia por buenas reviews |
-| Atletas toman decisiones a ciegas | Información transparente disponible |
+| Difícil saber si un plan es bueno | Reviews públicas guían la decisión |
+| Creadores sin incentivo de calidad | Competencia por buenas reviews |
+| Compradores toman decisiones a ciegas | Información transparente disponible |
 
 ### Beneficios
 
-**Para Atletas:**
-- Eligen coaches basados en experiencias reales
-- Evitan coaches con malas calificaciones
+**Para Compradores:**
+- Eligen planes basados en experiencias reales
+- Evitan planes con malas calificaciones
 - Pueden leer comentarios detallados
 
-**Para Coaches:**
-- Buenas calificaciones = más atletas
+**Para Creadores:**
+- Buenas calificaciones = más compradores
 - Feedback constructivo para mejorar
 - Diferenciación de la competencia
 
 **Para la App:**
 - Calidad general del marketplace
-- Coaches de baja calificación destacan
+- Creadores de baja calificación destacan
 - Comunidad autorregulada
 
 ---
@@ -53,7 +53,7 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 
 | Estrellas | Significado | Cuándo Usar |
 |-----------|-------------|-------------|
-| ⭐ | Muy malo | Plan inútil, coach inexistente |
+| ⭐ | Muy malo | Plan inútil, creador inexistente |
 | ⭐⭐ | Malo | No cumplió expectativas |
 | ⭐⭐⭐ | Regular | Cumple lo básico |
 | ⭐⭐⭐⭐ | Bueno | Buena experiencia, recomendable |
@@ -64,7 +64,7 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 ```
 ⭐ (1 estrella)
 ├── "No cumplió lo prometido"
-├── "Coach nunca respondió"
+├── "Creador nunca respondió"
 └── "Plan mal diseñado"
 
 ⭐⭐ (2 estrellas)
@@ -79,13 +79,13 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 
 ⭐⭐⭐⭐ (4 estrellas)
 ├── "Buen plan"
-├── "Coach atento"
+├── "Creador atento"
 └── "Recomendaría con reservas"
 
 ⭐⭐⭐⭐⭐ (5 estrellas)
 ├── "Excelente experiencia"
 ├── "Superó mis expectativas"
-├── "Coach excepcional"
+├── "Creador excepcional"
 └── "Totalmente recomendable"
 ```
 
@@ -95,7 +95,7 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 
 ### Momento de Calificar
 
-**El atleta puede calificar:**
+**El comprador puede calificar:**
 - Al finalizar un plan completo
 - Al cancelar suscripción (calificación de experiencia)
 - Mensualmente (para planes de duración indefinida)
@@ -103,19 +103,19 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 ### Paso a Paso
 
 ```
-1. Atleta completa/se cancela del plan
+1. Comprador completa/se cancela del plan
         ↓
 2. App solicita calificación
         ↓
-3. Atleta selecciona 1-5 estrellas
+3. Comprador selecciona 1-5 estrellas
         ↓
 4. Opcional: Agrega comentario
         ↓
 5. Calificación se publica (anónima o con nombre)
         ↓
-6. Coach recibe notificación
+6. Creador recibe notificación
         ↓
-7. Calificación afecta promedio del coach
+7. Calificación afecta promedio del creador
 ```
 
 ### Ejemplo de Pantalla
@@ -126,7 +126,7 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 ├─────────────────────────────────────┤
 │                                     │
 │  Plan: Maratón 42k - 12 semanas    │
-│  Coach: Carlos Méndez               │
+│  Creador: Carlos Méndez             │
 │                                     │
 │  ¿Cómo fue tu experiencia?          │
 │                                     │
@@ -135,8 +135,8 @@ Es una herramienta de **transparencia y reputación** que ayuda a otros atletas 
 │                                     │
 │  Comentario (opcional):             │
 │  ┌─────────────────────────────┐    │
-│  │ Excelente plan, el coach    │    │
-│  │ estuvo muy pendiente.       │    │
+│  │ Excelente plan, el creador  │    │
+│  │ estuvo muy pendiente.        │    │
 │  │ Cumplí mi objetivo de 4hrs. │    │
 │  └─────────────────────────────┘    │
 │                                     │
@@ -168,9 +168,9 @@ Total: 415 ÷ 100 = 4.15 estrellas
 
 ### Visualización
 
-**En perfil del coach:**
+**En perfil del creador:**
 ```
-COACH CARLOS MÉNDEZ ⭐ 4.8
+CREADOR CARLOS MÉNDEZ ⭐ 4.8
 
 Base de 127 reviews
 ├── ⭐⭐⭐⭐⭐ 85 reviews (67%)
@@ -181,7 +181,7 @@ Base de 127 reviews
 
 Últimas reviews:
 • "Excelente plan, muy completo" - ⭐⭐⭐⭐⭐
-• "Buen seguimiento del coach" - ⭐⭐⭐⭐
+• "Buen seguimiento del creador" - ⭐⭐⭐⭐
 • "Cumplió mis expectativas" - ⭐⭐⭐⭐⭐
 ```
 
@@ -191,7 +191,7 @@ Base de 127 reviews
 
 ### Públicas
 
-- **Calificación promedio** del coach (visible para todos)
+- **Calificación promedio** del creador (visible para todos)
 - **Número total de reviews** (transparencia)
 - **Distribución** (cuántas de cada estrella)
 
@@ -203,7 +203,7 @@ Base de 127 reviews
 ### Privadas
 
 - **Calificaciones individuales** (quién calificó qué)
-- Solo visible para el coach y la app
+- Solo visible para el creador y la app
 
 ---
 
@@ -216,16 +216,16 @@ Base de 127 reviews
 **Opcional:**
 - Texto libre (máximo 500 caracteres)
 - Aspectos destacados (tags predefinidos)
-  - "Comunicación"
-  - "Profesionalismo"
-  - "Resultados"
-  - "Plan bien estructurado"
+   - "Comunicación"
+   - "Profesionalismo"
+   - "Resultados"
+   - "Plan bien estructurado"
 
 ### Ejemplos de Comentarios
 
 **5 estrellas:**
 ```
-"Excelente coach, siempre respondió mis dudas.
+"Excelente creador, siempre respondió mis dudas.
 El plan fue progresivo y realista. Cumplí mi objetivo
 de correr 10k en 50 minutos. Totalmente recomendable!"
 ```
@@ -239,7 +239,7 @@ mi disponibilidad de tiempo. Pero en general excelente."
 
 **3 estrellas:**
 ```
-"Cumple lo básico. El plan es adecuado pero el coach
+"Cumple lo básico. El plan es adecuado pero el creador
 tarda en responder mensajes. Esperaba más seguimiento
 por el precio."
 ```
@@ -247,13 +247,13 @@ por el precio."
 **2 estrellas:**
 ```
 "El plan tenía errores, repeticiones de sesiones y
-faltaba información. El coach mejoró después de
+faltaba información. El creador mejoró después de
 comentarle, pero la experiencia inicial fue mala."
 ```
 
 **1 estrella:**
 ```
-"Desastroso. El coach nunca respondió mensajes,
+"Desastroso. El creador nunca respondió mensajes,
 el plan tenía sesiones imposibles de completar
 y cobró sin entregar el servicio. No recomendable."
 ```
@@ -264,11 +264,11 @@ y cobró sin entregar el servicio. No recomendable."
 
 ### Reglas
 
-1. **Una calificación por plan por atleta**
+1. **Una calificación por plan por comprador**
    - No se puede calificar el mismo plan dos veces
    - Si se repite suscripción, se puede actualizar calificación
 
-2. **Calificaciones solo de atletas que completaron**
+2. **Calificaciones solo de compradores que completaron**
    - Debe haber estado suscrito al menos 2 semanas
    - Evita calificaciones falsas de competidores
 
@@ -276,8 +276,8 @@ y cobró sin entregar el servicio. No recomendable."
    - Sistema detecta patrones sospechosos
    - Calificaciones de bots o cuentas fake se eliminan
 
-4. **Respuesta del coach**
-   - El coach puede responder a comentarios públicamente
+4. **Respuesta del creador**
+   - El creador puede responder a comentarios públicamente
    - Permite aclarar situaciones o agradecer
 
 ### Moderación
@@ -288,25 +288,25 @@ y cobró sin entregar el servicio. No recomendable."
 
 ---
 
-## 📈 Impacto en el Coach
+## 📈 Impacto en el Creador
 
 ### Beneficios de Buenas Calificaciones
 
 - ✅ **Mayor visibilidad** en búsquedas (algoritmo favorece buenas notas)
-- ✅ **Más conversiones** (atletas eligen coaches con ⭐ 4.5+)
+- ✅ **Más conversiones** (compradores eligen planes con ⭐ 4.5+)
 - ✅ **Puede cobrar más** (planes premium justificados)
-- ✅ **Confianza** de nuevos atletas
+- ✅ **Confianza** de nuevos compradores
 
 ### Consecuencias de Malas Calificaciones
 
 - ⚠️ **Menor visibilidad** (aparecen al final de búsquedas)
-- ⚠️ **Dificultad para conseguir atletas**
+- ⚠️ **Dificultad para conseguir compradores**
 - ⚠️ **Presión para mejorar** o cambiar estrategia
 - ⚠️ **Riesgo de eliminación** (si promedio < 2.0 por mucho tiempo)
 
 ---
 
-## 💡 Mejores Prácticas para Coaches
+## 💡 Mejores Prácticas para Creadores
 
 ### Para Obtener Buenas Calificaciones
 
@@ -319,12 +319,12 @@ y cobró sin entregar el servicio. No recomendable."
    - Feedback semanal constructivo
 
 3. **Seguimiento real**
-   - [[Flujo 5 - Coach revisión Diaria|Revisión diaria]] del trabajo
+   - [[Flujo 5 - Persona revisión Diaria|Revisión diaria]] del trabajo
    - Ajustes según evolución
 
 4. **Resultados**
-   - Atletas que cumplen objetivos califican mejor
-   - Celebrar logros de atletas
+   - Compradores que cumplen objetivos califican mejor
+   - Celebrar logros de compradores
 
 5. **Pedir calificaciones**
    - Al final del plan: "Si te gustó, califica por favor"
@@ -336,10 +336,10 @@ y cobró sin entregar el servicio. No recomendable."
 
 **Anterior:** [[Calendario Unificado]]  
 **Siguiente:** [[Precios y Comisiones]]  
-**Relacionados:** [[Persona]] | [[Flujo 4 - Coach revisa Semana]]
+**Relacionados:** [[Persona]] | [[Flujo 4 - Persona revisa Semana]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #funcionalidades #calificaciones #estrellas #reviews #reputacion*

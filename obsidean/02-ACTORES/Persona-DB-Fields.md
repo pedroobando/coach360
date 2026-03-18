@@ -1,15 +1,15 @@
 ---
-date: 2026-03-15
+title: Persona - Campos de Base de Datos
+description: Entidad unificada del marketplace P2P - Estructura en base de datos
 tags: [coach360, database, schema, persona, campos]
-fecha-creacion: 2026-03-15
-version: 2.0
+date: 2026-03-18
 ---
 
 # Campos de Base de Datos - Persona
 
 ## Tabla: `persons`
 
-Esta tabla unifica lo que anteriormente eran `coaches` y `athletes` en una sola entidad flexible.
+Esta tabla unifica lo que anteriormente eran `coaches` y `athletes` en una sola entidad flexible. Una persona puede ser creador y/o consumidor de planes.
 
 ---
 
@@ -33,9 +33,9 @@ Esta tabla unifica lo que anteriormente eran `coaches` y `athletes` en una sola 
 
 | Campo | Tipo | Nullable | Default | Descripción |
 |-------|------|----------|---------|-------------|
-| **totalPlansCreated** | INTEGER | NO | 0 | Total de planes que ha creado |
-| **totalPlansSold** | INTEGER | NO | 0 | Total de suscripciones vendidas |
-| **averageRating** | DECIMAL(3,2) | NO | 0.00 | Calificación promedio (1.00 - 5.00) |
+| **totalPlansCreated** | INTEGER | NO | 0 | Total de planes que ha creado (como CREADOR) |
+| **totalPlansSold** | INTEGER | NO | 0 | Total de compras de sus planes (métricas de ventas) |
+| **averageRating** | DECIMAL(3,2) | NO | 0.00 | Calificación promedio de sus planes (1.00 - 5.00) |
 
 ---
 
@@ -63,17 +63,158 @@ Esta tabla unifica lo que anteriormente eran `coaches` y `athletes` en una sola 
 
 ## Relaciones
 
-### Relaciones 1:N (Uno a Muchos)
-- `persons` → `person_certifications` (una persona tiene N certificaciones)
-- `persons` → `person_specializations` (una persona tiene N especializaciones)
-- `persons` → `person_social_networks` (una persona tiene N redes sociales)
-- `persons` → `plans` (una persona crea N planes)
-- `persons` → `training_activities` (una persona tiene N actividades de entrenamiento)
-- `persons` → `nutrition_activities` (una persona tiene N actividades de nutrición)
-- `persons` → `plan_subscriptions` (una persona tiene N suscripciones)
+### Relaciones 1:1
+- `persons` ←→ `users` (cada persona pertenece a un usuario de auth)
 
-### Relaciones N:1 (Muchos a Uno)
-- `persons` → `users` (cada persona pertenece a un usuario de auth)
+### Relaciones 1:N (Como CREADOR)
+- `persons` → `plans` (crea planes)
+- `persons` → `trainingActivities` (catálogo de ejercicios)
+- `persons` → `nutritionActivities` (catálogo de alimentos)
+
+### Relaciones 1:N (Como CREADOR - Credenciales)
+- `persons` → `personCertifications` (certificaciones deportivas)
+- `persons` → `personSpecializations` (especializaciones por disciplina)
+- `persons` → `personSocialNetworks` (redes sociales)
+
+### Relaciones 1:N (Como CONSUMIDOR)
+- `persons` → `planPurchases` (compra planes)
+- `persons` → `reviews` (califica planes)
+
+### Relaciones N:1 (Reversa)
+- `planPurchases` → `persons` (comprador)
+- `reviews` → `persons` (reviewer/revisor)
+
+---
+
+## Diagrama de Relaciones
+
+```
+┌──────────────────────────────────────────────────────────────────────┐
+│                           USERS (Better Auth)                        │
+│   id, name, email, emailVerified, image, role                        │
+└──────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    │ 1:1
+                                    ▼
+┌──────────────────────────────────────────────────────────────────────┐
+│                              PERSONS                                  │
+│   id (PK), userId (FK, UNIQUE)                                       │
+│   fullName, phone, dateOfBirth, bio, avatarUrl, city, country        │
+│   totalPlansCreated, totalPlansSold, averageRating                   │
+│   createdAt, updatedAt                                               │
+└──────────────────────────────────────────────────────────────────────┘
+     │
+     ├───┬── CREA ──────────────────┬──────────────────────────────────┐
+     │   │                           │                                  │
+     │   ▼                           ▼                                  │
+     │ ┌─────────────────┐  ┌─────────────────────┐                    │
+     │ │      PLANS       │  │  TRAININGACTIVITIES │                    │
+     │ │ (como creatorId)│  │  NUTRITIONACTIVITIES│                    │
+     │ └─────────────────┘  └─────────────────────┘                    │
+     │                                                             │
+     ├───┬── TIENE CREDENCIALES ──────────────────────┐              │
+     │   │                                             │              │
+     │   ▼                                             ▼              │
+     │ ┌───────────────────┐  ┌───────────────────┐                    │
+     │ │PERSONCERTIFICATIONS│ │PERSONSPECIALIZATIONS│                  │
+     │ └───────────────────┘  └───────────────────┘                    │
+     │   │                                             │              │
+     │   ▼                                             ▼              │
+     │ ┌─────────────────────────────────────────────────────────────┐ │
+     │ │              PERSONSOCIALNETWORKS                           │ │
+     │ └─────────────────────────────────────────────────────────────┘ │
+     │                                                             │
+     └───┬── COMPRA ───────────────────────────────────────────────┐ │
+         │                                                        │ │
+         ▼                                                        ▼ │
+   ┌─────────────────┐                                    ┌─────────────────┐
+   │ PLANPURCHASES   │                                    │    REVIEWS      │
+   │(como purchaserId│                                    │(como reviewerId) │
+   └─────────────────┘                                    └─────────────────┘
+```
+
+---
+
+## Enums Relacionados
+
+### expertiseLevelEnum
+
+```typescript
+export const expertiseLevelEnum = pgEnum('expertise_level', [
+  'beginner',     // Principiante
+  'intermediate', // Intermedio
+  'advanced',     // Avanzado
+  'expert',       // Experto
+]);
+```
+
+### socialNetworkTypeEnum
+
+```typescript
+export const socialNetworkTypeEnum = pgEnum('social_network_type', [
+  'instagram',
+  'facebook',
+  'youtube',
+  'twitter',
+  'website',
+  'tiktok',
+  'linkedin',
+  'other',
+]);
+```
+
+---
+
+## Ejemplos de Uso
+
+### Crear una Persona
+```typescript
+const newPerson = await db.insert(persons).values({
+  userId: authUser.id,
+  fullName: "Carlos Rodríguez",
+  phone: "+56912345678",
+  dateOfBirth: "1990-05-15",
+  bio: "Entusiasta del running y CrossFit",
+  city: "Santiago",
+  country: "Chile"
+});
+```
+
+### Obtener Perfil con Todas sus Relaciones
+```typescript
+const person = await db.query.persons.findFirst({
+  where: eq(persons.id, personId),
+  with: {
+    // Credenciales
+    certifications: true,
+    specializations: true,
+    socialNetworks: true,
+    // Como creador
+    createdPlans: {
+      where: eq(plans.status, 'active')
+    },
+    trainingActivities: true,
+    nutritionActivities: true,
+    // Como consumidor
+    purchases: {
+      with: { plan: true }
+    },
+    reviews: true
+  }
+});
+```
+
+### Buscar Personas por Ubicación
+```typescript
+const nearbyPersons = await db.query.persons.findMany({
+  where: and(
+    eq(persons.country, 'Chile'),
+    isNotNull(persons.city),
+    sql`${persons.totalPlansCreated} > 0` // Solo creadores
+  ),
+  orderBy: desc(persons.averageRating)
+});
+```
 
 ---
 
@@ -111,7 +252,7 @@ CREATE INDEX "persons_created_at_idx" ON "persons"("created_at");
 
 ---
 
-## Cambios desde Versión 1.0
+## Diferencia con Modelo Anterior
 
 ### Antes (Modelo Coach-Atleta)
 ```
@@ -141,50 +282,19 @@ persons (14 campos)
 
 ---
 
-## Ejemplos de Uso
-
-### Crear una Persona
-```typescript
-const newPerson = await db.insert(persons).values({
-  userId: authUser.id,
-  fullName: "Carlos Rodríguez",
-  phone: "+56912345678",
-  dateOfBirth: "1990-05-15",
-  bio: "Entusiasta del running y CrossFit",
-  city: "Santiago",
-  country: "Chile"
-});
-```
-
-### Obtener Perfil con Relaciones
-```typescript
-const person = await db.query.persons.findFirst({
-  where: eq(persons.id, personId),
-  with: {
-    certifications: true,
-    specializations: true,
-    createdPlans: true,
-    subscriptions: {
-      with: { plan: true }
-    }
-  }
-});
-```
-
----
-
 ## 🔗 Navegación
 
-**Anterior:** [[Persona]]  
-**Siguiente:** [[Certificaciones-y-Especializaciones]]  
+**Anterior:** [[Persona]] - Definición del actor  
+**Siguiente:** [[PersonCertification-DB-Fields]] - Certificaciones  
 **Relacionados:** 
-- [[Persona]] - Definición del actor
-- [[Plan-DB-Fields]] - Planes creados por la persona
-- [[PlanSubscription-DB-Fields]] - Suscripciones de la persona
+- [[PersonCertification-DB-Fields]] - Certificaciones deportivas
+- [[PersonSpecialization-DB-Fields]] - Especializaciones
+- [[PersonSocialNetwork-DB-Fields]] - Redes sociales
+- [[PlanPurchase-DB-Fields]] - Compras de planes
+- [[Review-DB-Fields]] - Calificaciones
+- [[Plan-DB-Fields]] - Planes creados
 
 ---
 
-*Fecha de creación: 2026-03-15*  
-*Última actualización: 2026-03-15*
-*Versión: 2.0*  
-*Tags: #coach360 #database #schema #persona #campos #sql*
+*Última actualización: 2026-03-18*
+*Versión: 2.0 - Modelo Marketplace P2P*

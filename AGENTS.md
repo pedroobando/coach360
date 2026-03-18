@@ -1,7 +1,7 @@
-# CoachRun - Instrucciones para Agentes de IA
+# Coach360 - Instrucciones para Agentes de IA
 
 ## Sobre el Proyecto
-CoachRun es una aplicación móvil que conecta coaches deportivos con atletas para la gestión de planes de entrenamiento y nutrición. Modelo de negocio tipo OnlyFans aplicado al deporte.
+Coach360 es una aplicación móvil que conecta coaches deportivos con atletas para la gestión de planes de entrenamiento y nutrición. Modelo de negocio tipo OnlyFans aplicado al deporte.
 
 ## Stack Tecnológico
 - **Framework:** Next.js (App Router)
@@ -118,7 +118,7 @@ components/
 - Usa las variantes de componentes cuando estén disponibles
 - Para cambios específicos, crea wrappers en `components/custom/`
 
-### Componentes Recomendados para CoachRun
+### Componentes Recomendados para Coach360
 - `button` - Acciones principales
 - `card` - Tarjetas de planes y sesiones
 - `input` - Formularios

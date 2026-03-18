@@ -1,7 +1,8 @@
 ---
-date: 2026-03-15
+title: Calendario Unificado
+description: Vista principal donde los compradores ven todos sus planes
 tags: [coach360, funcionalidades, calendario, unificado, vista]
-fecha-creacion: 2026-03-15
+date: 2026-03-18
 ---
 
 # Calendario Unificado
@@ -12,9 +13,9 @@ fecha-creacion: 2026-03-15
 
 ## 📋 Definición
 
-El **Calendario Unificado** es la vista principal donde los [[Atleta|atletas]] pueden ver **todos sus planes** de diferentes [[Coach|coaches]] y disciplinas en un solo lugar.
+El **Calendario Unificado** es la vista principal donde los compradores pueden ver **todos sus planes** de diferentes creadores y disciplinas en un solo lugar.
 
-Es la solución al problema de la multidisciplina: un atleta puede tener running + gimnasio + nutrición, y todo aparece organizado.
+Es la solución al problema de la multidisciplina: un comprador puede tener running + gimnasio + nutrición, y todo aparece organizado.
 
 ---
 
@@ -31,9 +32,9 @@ Es la solución al problema de la multidisciplina: un atleta puede tener running
 
 ### Multidisciplina Real
 
-- **Coach Running:** Plan de maratón
-- **Coach Gimnasio:** Fortalecimiento
-- **Nutricionista:** Plan alimenticio
+- **Creador Running:** Plan de maratón
+- **Creador Gimnasio:** Fortalecimiento
+- **Creador Nutrición:** Plan alimenticio
 
 **Resultado:** Todo en una sola vista semanal.
 
@@ -78,25 +79,25 @@ LEYENDA:
 MARTES 12 DE MARZO
 Semana 4 - Día 3
 
-🏃 RUNNING (Coach Carlos)
+🏃 RUNNING (Creador Carlos)
 Plan: Maratón 42k
-Tipo: Plan Grupal
+Categoría: Entrenamiento
 06:00 AM - Series 800m
 Bloques: Calentamiento → Trabajo
 Estado: Pendiente
 [START] [VER DETALLE]
 
-🏋️ MUSCULACIÓN (Coach Ana)
+🏋️ MUSCULACIÓN (Creadora Ana)
 Plan: Fortalecimiento Piernas
-Tipo: Plan Individual
+Categoría: Entrenamiento
 07:00 PM - Piernas
 Bloques: Calentamiento → Trabajo
 Estado: Pendiente
 [START] [VER DETALLE]
 
-🥗 NUTRICIÓN (Nutri Luis)
+🥗 NUTRICIÓN (Creador Luis)
 Plan: Mantenimiento Maratón
-Tipo: Plan Individual
+Categoría: Nutrición
 Todo el día
 Check: Desayuno ☐ Almuerzo ☐ Cena ☐ Snack ☐
 [VER MENÚ] [CHECK COMIDAS]
@@ -131,10 +132,7 @@ Check: Desayuno ☐ Almuerzo ☐ Cena ☐ Snack ☐
 
 ### Por Tipo de Plan
 
-| Badge | Significado |
-|-------|-------------|
-| "Grupal" | Plan Grupal |
-| "Individual" | Plan Individual |
+| "Entrenamiento" | Plan de Entrenamiento |
 
 ---
 
@@ -151,20 +149,20 @@ RESUMEN DEL DÍA:
 
 PLANES:
 
-1. 🏃 RUNNING (Plan Grupal)
-   Coach: Carlos M.
+1. 🏃 RUNNING (Entrenamiento)
+   Creador: Carlos M.
    Horario: 06:00 AM
    Estado: Pendiente
    [Iniciar]
 
-2. 🏋️ MUSCULACIÓN (Plan Individual)
-   Coach: Ana P.
+2. 🏋️ MUSCULACIÓN (Entrenamiento)
+   Creadora: Ana P.
    Horario: 07:00 PM
    Estado: Pendiente
    [Iniciar]
 
-3. 🥗 NUTRICIÓN (Plan Individual)
-   Nutricionista: Luis R.
+3. 🥗 NUTRICIÓN (Nutrición)
+   Creador: Luis R.
    Horario: Todo el día
    Estado: 0/4 comidas
    [Ver menú]
@@ -214,7 +212,7 @@ Todo día - Nutrición
 ## 🚨 Restricciones
 
 ### No Muestra
-- Planes de otros atletas
+- Planes de otros usuarios
 - Planes cancelados
 - Planes archivados
 
@@ -225,7 +223,7 @@ Todo día - Nutrición
 
 ### Horarios
 - Los planes no tienen horario fijo obligatorio
-- El atleta elige cuándo ejecutar cada plan
+- El comprador elige cuándo ejecutar cada plan
 
 ---
 
@@ -237,6 +235,5 @@ Todo día - Nutrición
 
 ---
 
-*Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #funcionalidades #calendario #unificado*

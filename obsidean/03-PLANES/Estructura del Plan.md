@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, planes, estructura, campos, datos, semanas]
 fecha-creacion: 2026-03-15
 ---
@@ -17,7 +17,6 @@ La **Estructura del Plan** define cómo se organizan y almacenan los datos de ca
 - Crear planes consistentes
 - Generar estadísticas precisas
 - Comparar evolución del atleta
-- Sincronizar cambios (planes grupales)
 
 ---
 
@@ -30,14 +29,13 @@ La **Estructura del Plan** define cómo se organizan y almacenan los datos de ca
 | **ID** | UUID | Identificador único | `plan_123e4567-e89b-12d3` |
 | **Título** | String | Nombre descriptivo | "Maratón 42k - Iniciación" |
 | **Descripción** | Text | Detalles del plan | "Plan para primer maratón..." |
-| **Coach ID** | UUID | Creador del plan | `coach_abc123` |
+| **Persona Creadora ID** | UUID | Creador del plan | `persona_abc123` |
 
-### 2. Tipo y Clase
+### 2. Categoría y Disciplina
 
 | Campo | Valores | Descripción |
 |-------|---------|-------------|
-| **Tipo** | [[Tipos de Plan - Grupal vs Individual\|Grupal]] / [[Tipos de Plan - Grupal vs Individual\|Individual]] | Destinatarios del plan |
-| **Clase** | [[Clases de Plan - Entrenamiento\|Entrenamiento]] / [[Clases de Plan - Nutrición\|Nutrición]] | Contenido del plan |
+| **Categoría** | Entrenamiento / Nutrición | Contenido del plan |
 | **Disciplina** | [[Disciplinas y Especialidades]] | Área deportiva |
 
 ### 3. Duración y Fechas
@@ -69,7 +67,6 @@ Ver sección "Bloques del Plan" abajo.
 | **Fecha Creación** | DateTime | Cuándo se creó |
 | **Última Modificación** | DateTime | Cuándo se editó |
 | **Estado** | Enum | Borrador / Activo / Archivado |
-| **Número Atletas** | Integer | Cuántos atletas lo tienen |
 
 ---
 
@@ -87,7 +84,7 @@ BLOQUES POR DEFECTO:
 └── Vuelta a la Calma
 ```
 
-**Nota:** El coach puede modificar, agregar o eliminar bloques según su metodología.
+**Nota:** El creador puede modificar, agregar o eliminar bloques según su metodología.
 
 ### Para Nutrición
 
@@ -263,30 +260,16 @@ BLOQUES POR DEFECTO:
 
 La estructura dispersa permite generar:
 
-**Para Coaches:**
-- Volumen semanal por atleta
+**Para Creadores:**
+- Volumen semanal por comprador
 - Ritmos promedios y tendencias
 - Cumplimiento por día/semana
-- Comparativas entre atletas
 
-**Para Atletas:**
+**Para Compradores:**
 - Evolución personal en el tiempo
 - Comparativa semana a semana
 - Streak de cumplimiento
 - Mejores ritmos/distancias
-
----
-
-## 🔄 Sincronización (Planes Grupales)
-
-Cuando una [[Persona|persona]] edita un plan grupal:
-
-1. **Cambio en estructura** → Se propaga a todos los atletas
-2. **Notificación push** → "El coach actualizó el plan"
-3. **Versión anterior** → Se guarda en historial
-4. **Atletas ven** → La nueva versión inmediatamente
-
-**Planes Individuales** → No tienen sincronización (afectan solo a un atleta)
 
 ---
 
@@ -301,11 +284,11 @@ Ver ejemplos detallados:
 ## 🔗 Navegación
 
 **Anterior:** [[Persona]]  
-**Siguiente:** [[Tipos de Plan - Grupal vs Individual]]  
+**Siguiente:** [[Clases de Plan - Entrenamiento]]  
 **Relacionados:** [[Unidades de Medida]] | [[Disciplinas y Especialidades]] | [[Clases de Plan - Entrenamiento]] | [[Clases de Plan - Nutrición]]
 
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #planes #estructura #datos #semanas*

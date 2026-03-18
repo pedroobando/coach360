@@ -24,33 +24,51 @@ import * as nutritionPlanSchema from './nutrition-plan.schema';
 import * as nutritionActivitySchema from './nutrition-activity.schema';
 import * as nutritionBlockActivitySchema from './nutrition-block-activity.schema';
 
+// Marketplace schemas
+import * as countriesSchema from './countries.schema';
+import * as banksSchema from './banks.schema';
+import * as bankAccountsSchema from './bank-accounts.schema';
+import * as planPurchasesSchema from './plan-purchases.schema';
+import * as planExecutionsSchema from './plan-executions.schema';
+import * as paymentReceiptsSchema from './payment-receipts.schema';
+import * as reviewsSchema from './reviews.schema';
+
 // Combine all schemas for migrations
 export const dbSchema = {
   // Better Auth
   ...authSchema,
-  
+
   // Person schemas
   ...personSchema,
   ...personCertificationSchema,
   ...personSpecializationSchema,
   ...personSocialSchema,
-  
+
   // Plan schemas
   ...planSchema,
   ...planSubscriptionSchema,
   ...weekSchema,
   ...daySchema,
   ...blockSchema,
-  
+
   // Training schemas
   ...trainingPlanSchema,
   ...trainingActivitySchema,
   ...trainingBlockActivitySchema,
-  
+
   // Nutrition schemas
   ...nutritionPlanSchema,
   ...nutritionActivitySchema,
   ...nutritionBlockActivitySchema,
+
+  // Marketplace schemas
+  ...countriesSchema,
+  ...banksSchema,
+  ...bankAccountsSchema,
+  ...planPurchasesSchema,
+  ...planExecutionsSchema,
+  ...paymentReceiptsSchema,
+  ...reviewsSchema,
 } as const;
 
 // Re-export Person types
@@ -75,3 +93,12 @@ export type { TrainingBlockActivity, NewTrainingBlockActivity } from './training
 export type { NutritionPlan, NewNutritionPlan } from './nutrition-plan.schema';
 export type { NutritionActivity, NewNutritionActivity } from './nutrition-activity.schema';
 export type { NutritionBlockActivity, NewNutritionBlockActivity } from './nutrition-block-activity.schema';
+
+// Re-export Marketplace types
+export type { Country, NewCountry } from './countries.schema';
+export type { Bank, NewBank } from './banks.schema';
+export type { BankAccount, NewBankAccount } from './bank-accounts.schema';
+export type { PlanPurchase, NewPlanPurchase } from './plan-purchases.schema';
+export type { PlanExecution, NewPlanExecution } from './plan-executions.schema';
+export type { PaymentReceipt, NewPaymentReceipt } from './payment-receipts.schema';
+export type { Review, NewReview } from './reviews.schema';

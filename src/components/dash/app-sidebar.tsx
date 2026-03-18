@@ -8,7 +8,7 @@ export function AppSidebar() {
   return (
     <Sidebar>
       <SidebarHeader>
-        <h2 className="px-4 text-lg font-semibold">CoachRun</h2>
+        <h2 className="px-4 text-lg font-semibold">Coach360</h2>
       </SidebarHeader>
       <SidebarContent>
         <SidebarMenu>

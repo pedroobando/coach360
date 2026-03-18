@@ -1,10 +1,10 @@
-# CoachRun
+# Coach360
 
 Aplicación móvil marketplace P2P que conecta coaches deportivos con atletas para la gestión de planes de entrenamiento y nutrición. Modelo de negocio tipo OnlyFans aplicado al deporte.
 
 ## 🚀 Descripción
 
-CoachRun democratiza el acceso al entrenamiento profesional permitiendo que cualquier persona pueda crear, compartir y monetizar planes de entrenamiento y nutrición deportiva, mientras otros pueden suscribirse y seguir estos planes de forma estructurada.
+Coach360 democratiza el acceso al entrenamiento profesional permitiendo que cualquier persona pueda crear, compartir y monetizar planes de entrenamiento y nutrición deportiva, mientras otros pueden suscribirse y seguir estos planes de forma estructurada.
 
 **Filosofía:** "Cualquiera puede crear, cualquiera puede aprender. El conocimiento deportivo es de todos."
 

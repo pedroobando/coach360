@@ -1,12 +1,12 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, glosario, definiciones, abreviaturas, terminos]
 fecha-creacion: 2026-03-15
 ---
 
 # 99 - Glosario
 
-> **"El lenguaje común que une a coaches y atletas."**
+> **"El lenguaje común que une a creadores y compradores."**
 
 ---
 
@@ -15,11 +15,11 @@ fecha-creacion: 2026-03-15
 **AMRAP** (As Many Rounds As Possible)  
 Máximo de rondas posibles en un tiempo determinado. Usado en CrossFit y entrenamiento funcional.
 
-**Atleta**  
-Persona que recibe y ejecuta planes de entrenamiento o nutrición. Suscriptor de planes de coaches.
-
 **Activo (Plan)**  
-Plan que está siendo utilizado actualmente por uno o más atletas.
+Plan que está siendo utilizado actualmente por uno o más compradores.
+
+**Actividad**  
+Ejercicio o alimento dentro de un bloque de un plan.
 
 ---
 
@@ -29,7 +29,7 @@ Plan que está siendo utilizado actualmente por uno o más atletas.
 Bloque de entrenamiento enfocado en resistencia aeróbica. Ritmo cómodo, conversacional.
 
 **Bloque**  
-Sección de un plan de entrenamiento (ej: Calentamiento, Trabajo, Vuelta a la calma).
+Sección de un plan de entrenamiento (ej: Calentamiento, Trabajo, Vuelta a la calma) o nutrición (ej: Desayuno, Almuerzo).
 
 **Borrador**  
 Plan creado pero no enviado aún. Estado temporal.
@@ -42,16 +42,13 @@ Plan creado pero no enviado aún. Estado temporal.
 Bloque inicial de entrenamiento para preparar el cuerpo. Incluye trote suave y movilidad.
 
 **Calificación**  
-Sistema de 1-5 estrellas que los atletas dan a los planes. Mide satisfacción y calidad.
+Sistema de 1-5 estrellas que los compradores dan a los planes. Mide satisfacción y calidad.
 
 **Calendario Unificado**  
-Vista donde el atleta ve todos sus planes de diferentes coaches en un solo lugar.
+Vista donde el comprador ve todos sus planes de diferentes creadores en un solo lugar.
 
-**Clase (de Plan)**  
+**Categoría (de Plan)**  
 Tipo de contenido: Entrenamiento o Nutrición.
-
-**Coach**  
-Creador de planes, experto deportivo que monetiza su conocimiento.
 
 **Comisión**  
 Porcentaje (20%) que la app retiene de cada suscripción.
@@ -88,9 +85,6 @@ Tiempo total de un plan, medido en semanas.
 
 ## E
 
-**Evidencias**  
-Fotos o videos que el atleta sube como prueba de haber completado sesiones.
-
 **EMOM** (Every Minute On the Minute)  
 Realizar trabajo al inicio de cada minuto. Usado en entrenamiento funcional.
 
@@ -98,7 +92,10 @@ Realizar trabajo al inicio de cada minuto. Usado en entrenamiento funcional.
 Clase de plan enfocada en actividad física y ejercicio.
 
 **Especialidad**  
-Área específica de expertise de un coach (ej: Maratón, Nutrición deportiva).
+Área específica de expertise de un creador (ej: Maratón, Nutrición deportiva).
+
+**Evidencias**  
+Fotos o videos que el comprador sube como prueba de haber completado sesiones.
 
 ---
 
@@ -108,7 +105,7 @@ Clase de plan enfocada en actividad física y ejercicio.
 Entrenamiento con cambios de ritmo irregulares. Sueco por "juego de velocidad".
 
 **Feed**  
-Flujo de actividad que muestra acciones recientes de atletas.
+Flujo de actividad que muestra acciones recientes de compradores.
 
 **Fuerza**  
 Capacidad muscular para generar tensión contra resistencia.
@@ -119,9 +116,6 @@ Capacidad muscular para generar tensión contra resistencia.
 
 **Gratuito**  
 Plan que no requiere pago. Limitado en duración y funcionalidades.
-
-**Grupal**  
-Tipo de plan enviado a múltiples atletas simultáneamente con sincronización.
 
 ---
 
@@ -136,9 +130,6 @@ Registro pasado de planes completados y datos de entrenamiento.
 ---
 
 ## I
-
-**Individual**  
-Tipo de plan personalizado para un solo atleta específico.
 
 **Intensidad**  
 Nivel de esfuerzo requerido en una sesión. Puede medirse en zona cardíaca, RPE, etc.
@@ -170,7 +161,7 @@ Carrera de 21.097 kilómetros (13.1 millas).
 Proceso de generar ingresos a través de la venta de planes.
 
 **Multidisciplina**  
-Capacidad de un atleta de tener planes de múltiples coaches en diferentes áreas.
+Capacidad de un comprador de tener planes de múltiples creadores en diferentes áreas.
 
 ---
 
@@ -184,20 +175,23 @@ Clase de plan enfocada en alimentación, dietas y hábitos alimenticios.
 ## O
 
 **Onboarding**  
-Proceso de registro y verificación para nuevos coaches.
+Proceso de registro y verificación para nuevos creadores.
 
 ---
 
 ## P
 
 **Pago**  
-Suscripción mensual que el atleta realiza para acceder a planes.
+Suscripción mensual que el comprador realiza para acceder a un plan.
 
 **Pico**  
 Punto máximo de intensidad o volumen antes de una competencia.
 
 **Plan**  
-Estructura organizada de entrenamiento o nutrición con duración definida.
+Estructura organizada de entrenamiento o nutrición con duración definida. Un producto digital en el marketplace.
+
+**Producto Digital**  
+Un plan es un producto digital que se vende en el marketplace.
 
 **Progresivo**  
 Aumento gradual de carga, intensidad o volumen a lo largo del tiempo.
@@ -238,7 +232,7 @@ Marcar una sesión como no completada con motivo opcional.
 Período de 7 días (Domingo a Sábado) en estructura de plan.
 
 **Sensaciones**  
-Registro subjetivo del atleta sobre cómo se sintió (escala 1-10).
+Registro subjetivo del comprador sobre cómo se sintió (escala 1-10).
 
 **Serie**  
 Grupo de repeticiones consecutivas de un ejercicio.
@@ -252,9 +246,6 @@ Racha consecutiva de días o sesiones completadas.
 **Suscripción**  
 Pago mensual recurrente por acceso a un plan.
 
-**Sincronización**  
-Actualización automática de planes grupales a todos los miembros.
-
 ---
 
 ## T
@@ -264,9 +255,6 @@ Reducción gradual de volumen antes de competencia para recuperación.
 
 **Tiempo**  
 Duración de una sesión o actividad, medido en minutos y segundos.
-
-**Tipo (de Plan)**  
-Grupal o Individual. Define destinatarios y sincronización.
 
 **Trabajo**  
 Bloque principal del entrenamiento donde se realiza la carga específica.
@@ -283,7 +271,7 @@ Variable configurable según disciplina (km, repeticiones, peso, etc.).
 ## V
 
 **Verificación**  
-Proceso de validación de identidad del coach mediante documentos.
+Proceso de validación de identidad del creador mediante documentos.
 
 **Volumen**  
 Cantidad total de trabajo (kilómetros, repeticiones, series, etc.).
@@ -320,5 +308,5 @@ Rango de frecuencia cardíaca que indica intensidad de esfuerzo.
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #glosario #definiciones #abreviaturas #terminos*

@@ -53,25 +53,14 @@
     },
   },
 
-  "agent": {
-    "routing": {
-      "*.md": {
-        "useSubagent": true,
-        "model": "small_model",
-      },
-    },
-    "short": {
-      "description": "Agente para ejecutar comandos pnpm y npx de forma automática usando el modelo pequeño",
-      "mode": "subagent",
-      "model": "small_model",
-      "permission": {
-        "bash": {
-          "pnpm *": "allow",
-          "npx *": "allow",
-        },
-      },
-    },
-  },
+  // "agent": {
+  //   "routing": {
+  //     "*.md": {
+  //       "useSubagent": true,
+  //       "model": "small_model",
+  //     },
+  //   },
+  // },
 
   "autoupdate": true,
 }

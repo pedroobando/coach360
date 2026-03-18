@@ -1,104 +1,103 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, problema, solucion, valor, whatsapp]
 fecha-creacion: 2026-03-15
 ---
 
 # 01 - Problema que Resuelve
 
-> **"Los coaches pierden el control. Los atletas pierden el rumbo."**
+> **"Los creadores pierden el control. Los compradores pierden el rumbo."**
 
 ---
 
 ## ❌ Situación Actual (WhatsApp)
 
-La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería instantánea. Esto crea múltiples problemas:
+La mayoría de creadores de planes deportivos gestionan a sus compradores mediante WhatsApp o mensajería instantánea. Esto crea múltiples problemas:
 
-### Problemas del Coach
+### Problemas del Creador
 
 | Problema | Consecuencia |
 |----------|--------------|
-| Texto plano sin estructura | Atletas interpretan mal las sesiones |
+| Texto plano sin estructura | Compradores interpretan mal las sesiones |
 | Sin seguimiento sistemático | No sabe quién cumplió o quién no |
 | Evidencias perdidas en el chat | Fotos/videos se pierden en conversaciones |
-| Planes estáticos | Si cambia algo, debe reenviar a todos |
+| Planes estáticos | Si cambia algo, debe reenviar a cada comprador |
 | Sin historial de evolución | No puede comparar progreso en el tiempo |
 | Sin monetización | Trabaja "a gratis" o cobra informalmente |
-| Sin visibilidad | Nadie sabe si es buen coach o no |
+| Sin visibilidad | Nadie sabe si es buen creador o no |
 
-### Problemas del Atleta
+### Problemas del Comprador
 
 | Problema | Consecuencia |
 |----------|--------------|
 | Dependencia de relojes GPS | Sin reloj caro, sin seguimiento profesional |
 | Confusión en las instrucciones | "¿Cuántas series eran? ¿Cuál era el ritmo?" |
 | Sin registro de progreso | No sabe si está mejorando o no |
-| Dificultad para elegir coach | No hay referencias ni calificaciones |
+| Dificultad para elegir creador | No hay referencias ni calificaciones |
 | Sin herramientas profesionales | Todo es manual y desorganizado |
 
 ---
 
 ## ✅ Solución Coach360
 
-### Para el Coach
+### Para el Creador
 
 | Problema | Solución Coach360 |
 |----------|-------------------|
-| Texto plano | [[Estructura del Plan\|Constructor visual]] con bloques estructurados |
-| Sin seguimiento | [[Flujo 5 - Coach revisión Diaria\|Dashboard diario]] de cumplimiento y evolución |
-| Evidencias perdidas | [[Flujo 3 - Atleta ejecuta Sesión\|Galería organizada]] por sesión y semana |
-| Planes estáticos | [[Tipos de Plan - Grupal vs Individual\|Plan grupal sincronizado]]: un cambio, todos actualizados |
-| Sin historial | [[Flujo 4 - Coach revisa Semana\|Gráficas de ritmo, volumen, consistencia]] |
-| Sin monetización | [[02 - Modelo de Negocio\|Suscripción mensual]] integrada con pago automático |
-| Sin visibilidad | [[Sistema de Calificaciones\|Calificaciones públicas 1-5 estrellas]] |
+| Texto plano | [[Estructura del Plan|Constructor visual]] con bloques estructurados |
+| Sin seguimiento | [[Flujo 5 - Persona revisión Diaria|Dashboard diario]] de cumplimiento y evolución |
+| Evidencias perdidas | [[Flujo 3 - Persona ejecuta Plan|Galería organizada]] por sesión y semana |
+| Planes estáticos | Un cambio se refleja en el plan actualizado |
+| Sin historial | [[Flujo 4 - Persona revisa Semana|Gráficas de ritmo, volumen, consistencia]] |
+| Sin monetización | [[02 - Modelo de Negocio|Suscripción mensual]] integrada con pago automático |
+| Sin visibilidad | [[Sistema de Calificaciones|Calificaciones públicas 1-5 estrellas]] |
 
-### Para el Atleta
+### Para el Comprador
 
 | Problema | Solución Coach360 |
 |----------|-------------------|
-| Dependencia GPS | [[Cronómetro Nativo\|Cronómetro nativo]] Start/End en la app |
-| Confusión | [[Estructura del Plan\|Estructura visual clara]] con bloques definidos |
-| Sin registro | [[Flujo 3 - Atleta ejecuta Sesión\|Historial completo]] de todas las sesiones |
-| Sin referencias | [[Sistema de Calificaciones\|Perfiles públicos]] con calificaciones y reseñas |
-| Sin herramientas | App completa con [[Cronómetro Nativo\|cronómetro]], [[Calendario Unificado\|calendario]], [[Flujo 3 - Atleta ejecuta Sesión\|registro]] |
+| Dependencia GPS | [[Cronómetro Nativo|Cronómetro nativo]] Start/End en la app |
+| Confusión | [[Estructura del Plan|Estructura visual clara]] con bloques definidos |
+| Sin registro | [[Flujo 3 - Persona ejecuta Plan|Historial completo]] de todas las sesiones |
+| Sin referencias | [[Sistema de Calificaciones|Perfiles públicos]] con calificaciones y reseñas |
+| Sin herramientas | App completa con [[Cronómetro Nativo|cronómetro]], [[Calendario Unificado|calendario]], [[Flujo 3 - Persona ejecuta Plan|registro]] |
 
 ---
 
 ## 🎯 Beneficios por Actor
 
-### Coach
+### Creador
 
 **Eficiencia Operativa**
-- Gestionar 50 atletas como si fueran 5
-- [[Tipos de Plan - Grupal vs Individual\|Planes grupales]] sincronizados ahorran tiempo
-- [[Flujo 5 - Coach revisión Diaria\|Revisión diaria]] automatizada
+- Gestionar múltiples compradores eficientemente
+- [[Flujo 5 - Persona revisión Diaria|Revisión diaria]] automatizada
 
 **Control Profesional**
-- [[Estructura del Plan\|Estructura profesional]] de planes
-- [[Flujo 4 - Coach revisa Semana\|Seguimiento de evolución]] en el tiempo
-- [[Flujo 5 - Coach revisión Diaria\|Detección temprana]] de problemas
+- [[Estructura del Plan|Estructura profesional]] de planes
+- [[Flujo 4 - Persona revisa Semana|Seguimiento de evolución]] en el tiempo
+- [[Flujo 5 - Persona revisión Diaria|Detección temprana]] de problemas
 
 **Monetización**
-- [[Precios y Comisiones\|Cobra lo que vale tu conocimiento]] ($4.99-$49.99)
+- [[Precios y Comisiones|Cobra lo que vale tu conocimiento]] ($4.99-$49.99)
 - Pagos automáticos mensuales
-- [[Sistema de Calificaciones\|Calificaciones]] que atraen más clientes
+- [[Sistema de Calificaciones|Calificaciones]] que atraen más compradores
 
-### Atleta
+### Comprador
 
 **Accesibilidad**
 - No necesita reloj GPS caro ([[Cronómetro Nativo]])
 - Planes desde $4.99/mes
-- [[Planes Gratuitos vs Pagos\|Prueba gratis]] antes de pagar (limitado)
+- [[Planes Gratuitos vs Pagos|Prueba gratis]] antes de pagar (limitado)
 
 **Claridad**
-- [[Estructura del Plan\|Estructura visual]] del entrenamiento diario
-- [[Calendario Unificado\|Todos los planes en un solo lugar]]
-- [[Glosario|Abreviaturas]] del coach explicadas
+- [[Estructura del Plan|Estructura visual]] del entrenamiento diario
+- [[Calendario Unificado|Todos los planes en un solo lugar]]
+- [[Glosario|Abreviaturas]] del creador explicadas
 
 **Progreso**
-- [[Flujo 3 - Atleta ejecuta Sesión\|Historial]] de todas las sesiones
-- [[Flujo 4 - Coach revisa Semana\|Evolución]] en el tiempo
-- [[Sistema de Calificaciones\|Feedback]] del coach
+- [[Flujo 3 - Persona ejecuta Plan|Historial]] de todas las sesiones
+- [[Flujo 4 - Persona revisa Semana|Evolución]] en el tiempo
+- [[Sistema de Calificaciones|Feedback]] del creador
 
 ---
 
@@ -108,25 +107,21 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
    - Democratiza el entrenamiento profesional
    - Sin dependencia de hardware caro
 
-2. **[[Tipos de Plan - Grupal vs Individual|Planes grupales sincronizados]]**
-   - Eficiencia masiva para coaches
-   - Un cambio, todos actualizados
-
-3. **[[Flujo 5 - Coach revisión Diaria|Revisión diaria del coach]]**
+2. **[[Flujo 5 - Persona revisión Diaria|Revisión diaria del creador]]**
    - Acompañamiento continuo
    - No solo "enviar y olvidar"
 
-4. **[[Calendario Unificado|Multidisciplina real]]**
-   - Un atleta, múltiples coaches
+3. **[[Calendario Unificado|Multidisciplina real]]**
+   - Un comprador, múltiples creadores
    - Todo en un solo calendario
 
-5. **[[Sistema de Calificaciones|Sistema de calificaciones]]**
+4. **[[Sistema de Calificaciones|Sistema de calificaciones]]**
    - Transparencia total
-   - Coaches destacan por mérito
+   - Creadores destacan por mérito
 
-6. **[[Unidades de Medida|Unidades de medida configurables]]**
+5. **[[Unidades de Medida|Unidades de medida configurables]]**
    - Cada disciplina tiene sus variables
-   - Flexibilidad total para el coach
+   - Flexibilidad total para el creador
 
 ---
 
@@ -134,9 +129,9 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 
 ### Para el Ecosistema Deportivo
 
-- **Democratización**: Más atletas acceden a entrenamiento profesional
-- **Profesionalización**: Coaches pueden vivir de su pasión
-- **Comunidad**: Conexión coach-atleta más sólida
+- **Democratización**: Más compradores acceden a entrenamiento profesional
+- **Profesionalización**: Creadores pueden vivir de su pasión
+- **Comunidad**: Conexión creador-comprador más sólida
 - **Calidad**: La competencia por calificaciones mejora la oferta
 
 ---
@@ -150,5 +145,5 @@ La mayoría de coaches gestionan sus atletas mediante WhatsApp o mensajería ins
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #problema #solucion #valor #whatsapp*

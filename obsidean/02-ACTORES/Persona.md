@@ -1,8 +1,8 @@
 ---
-date: 2026-03-15
-tags: [coach360, actores, persona, usuario, perfil]
-fecha-creacion: 2026-03-15
-version: 2.0
+title: Persona
+description: Entidad unificada del marketplace P2P - Cualquier persona puede ser creador y/o consumidor
+tags: [coach360, actores, persona, marketplace, p2p]
+date: 2026-03-18
 ---
 
 # Persona
@@ -55,6 +55,7 @@ No existen roles fijos. No hay distinción entre "coach" y "atleta". Solo hay **
 ## 📋 Perfil de Persona
 
 ### Datos Básicos (Obligatorios)
+
 | Campo | Descripción |
 |-------|-------------|
 | **Nombre completo** | Tu identidad pública |
@@ -65,6 +66,7 @@ No existen roles fijos. No hay distinción entre "coach" y "atleta". Solo hay **
 | **Foto de perfil** | Tu imagen pública |
 
 ### Datos Opcionales (Credibilidad)
+
 | Campo | Descripción |
 |-------|-------------|
 | **Certificaciones** | Títulos deportivos, cursos, etc. |
@@ -77,6 +79,7 @@ No existen roles fijos. No hay distinción entre "coach" y "atleta". Solo hay **
 ## 🔄 Transiciones de Rol
 
 ### Caso 1: Consumidor → Creador
+
 **Pedro** lleva 2 años suscrito a planes de running. Ha aprendido mucho y quiere compartir su experiencia.
 
 1. Crea su perfil de persona
@@ -89,6 +92,7 @@ No existen roles fijos. No hay distinción entre "coach" y "atleta". Solo hay **
 ---
 
 ### Caso 2: Creador → Consumidor
+
 **María** es creadora exitosa de planes de nutrición. Quiere diversificar su entrenamiento.
 
 1. Busca planes de yoga en el marketplace
@@ -100,6 +104,7 @@ No existen roles fijos. No hay distinción entre "coach" y "atleta". Solo hay **
 ---
 
 ### Caso 3: Ambos Roles Simultáneos
+
 **Carlos** es un atleta experimentado que:
 
 - **Vende**: Planes de CrossFit (rol creador)
@@ -121,8 +126,8 @@ Cada persona tiene un perfil público con métricas transparentes:
 │                                     │
 │  📈 Métricas                        │
 │  ├── Planes creados: 5              │
-│  ├── Suscripciones vendidas: 127    │
-│  ├── Calificación promedio: 4.7 ⭐  │
+│  ├── Suscripciones vendidas: 127   │
+│  ├── Calificación promedio: 4.7 ⭐   │
 │  └── Total de reseñas: 89           │
 │                                     │
 │  🏆 Especializaciones               │
@@ -168,6 +173,7 @@ Cada persona tiene un perfil público con métricas transparentes:
 ## 📱 Ejemplos de Personas Exitosas
 
 ### Persona Tipo 1: El Experto Certificado
+
 **Laura** - Nutricionista deportiva con 10 años de experiencia
 - 15 planes de nutrición creados
 - 500+ suscriptores activos
@@ -175,6 +181,7 @@ Cada persona tiene un perfil público con métricas transparentes:
 - **Ingreso**: ~$4,000/mes
 
 ### Persona Tipo 2: El Autodidacta
+
 **Diego** - De sedentario a maratonista en 3 años
 - 3 planes de running creados
 - 150 suscriptores
@@ -183,6 +190,7 @@ Cada persona tiene un perfil público con métricas transparentes:
 - **También compra**: Plan de nutrición y plan de fuerza
 
 ### Persona Tipo 3: El Consumidor Puro
+
 **Ana** - Principiante que solo compra planes
 - 0 planes creados
 - Suscripta a 4 planes diferentes
@@ -193,16 +201,16 @@ Cada persona tiene un perfil público con métricas transparentes:
 ## 🔗 Navegación
 
 **Anterior:** [[ÍNDICE - Coach360]]  
-**Siguiente:** [[Certificaciones-y-Especializaciones]]  
+**Siguiente:** [[Person-DB-Fields]]  
 **Relacionados:** 
-- [[Certificaciones-y-Especializaciones]] - Credenciales deportivas opcionales
-- [[Redes-Sociales]] - Perfiles sociales
-- [[02 - Modelo de Negocio]] - Cómo monetizar
-- [[Perfil y Verificación del Coach]] - Configuración de cuenta
+- [[Person-DB-Fields]] - Campos en base de datos
+- [[PersonCertification-DB-Fields]] - Certificaciones
+- [[PersonSpecialization-DB-Fields]] - Especializaciones
+- [[PersonSocialNetwork-DB-Fields]] - Redes sociales
+- [[PlanPurchase-DB-Fields]] - Compras de planes
+- [[Review-DB-Fields]] - Calificaciones
 
 ---
 
-*Fecha de creación: 2026-03-15*  
-*Última actualización: 2026-03-15*
-*Versión: 2.0 - Modelo Marketplace*  
-*Tags: #coach360 #persona #actor #perfil #marketplace #p2p*
+*Última actualización: 2026-03-18*
+*Versión: 2.0 - Modelo Marketplace P2P*

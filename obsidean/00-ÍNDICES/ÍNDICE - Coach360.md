@@ -1,8 +1,8 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, indice, master, documentacion, proyecto]
 fecha-creacion: 2026-03-15
-version: 1.0
+version: 2.0
 estado: completado
 ---
 
@@ -39,7 +39,6 @@ COACH360/
 │   └── Redes-Sociales.md
 ├── 03-PLANES/
 │   ├── Estructura del Plan.md
-│   ├── Tipos de Plan - Grupal vs Individual.md
 │   ├── Clases de Plan - Entrenamiento.md
 │   ├── Clases de Plan - Nutrición.md
 │   ├── Disciplinas y Especialidades.md
@@ -52,11 +51,10 @@ COACH360/
 │   ├── Precios y Comisiones.md
 │   └── Planes Gratuitos vs Pagos.md
 ├── 06-FLUJOS/
-│   ├── Flujo 1 - Coach crea Plan Grupal.md
-│   ├── Flujo 2 - Coach crea Plan Individual.md
-│   ├── Flujo 3 - Atleta ejecuta Sesión.md
-│   ├── Flujo 4 - Coach revisa Semana.md
-│   └── Flujo 5 - Coach revisión Diaria.md
+│   ├── Flujo 1 - Persona crea Plan.md
+│   ├── Flujo 3 - Persona ejecuta Plan.md
+│   ├── Flujo 4 - Persona revisa Semana.md
+│   └── Flujo 5 - Persona revisión Diaria.md
 └── 07-ONBOARDING/
     └── Perfil y Verificación del Coach.md
 ```
@@ -77,7 +75,6 @@ COACH360/
 
 ### Planes (Core del Negocio)
 - [[Estructura del Plan]] - Campos, duración, semana (Dom-Sáb)
-- [[Tipos de Plan - Grupal vs Individual]] - Sincronización y destinatarios
 - [[Clases de Plan - Entrenamiento]] - Running, Crossfit, Musculación, etc.
 - [[Clases de Plan - Nutrición]] - Alimentación según objetivos
 - [[Disciplinas y Especialidades]] - Lista completa de deportes soportados
@@ -93,11 +90,10 @@ COACH360/
 - [[Planes Gratuitos vs Pagos]] - Limitaciones de planes gratis
 
 ### Flujos de Uso
-- [[Flujo 1 - Coach crea Plan Grupal]] - Creación de plan compartido
-- [[Flujo 2 - Coach crea Plan Individual]] - Creación de plan personalizado
-- [[Flujo 3 - Atleta ejecuta Sesión]] - Ejecución de plan suscrito
-- [[Flujo 4 - Coach revisa Semana]] - Análisis semanal de suscriptores
-- [[Flujo 5 - Coach revisión Diaria]] - Seguimiento diario continuo
+- [[Flujo 1 - Persona crea Plan]] - Creación de un plan
+- [[Flujo 3 - Persona ejecuta Plan]] - Ejecución de plan suscrito
+- [[Flujo 4 - Persona revisa Semana]] - Análisis semanal de suscriptores
+- [[Flujo 5 - Persona revisión Diaria]] - Seguimiento diario continuo
 
 ### Onboarding
 - [[Perfil y Verificación del Coach]] - Registro, verificación opcional, pagos
@@ -110,7 +106,6 @@ COACH360/
 Persona → crea → Plan → suscrito por → Persona
 Persona → califica → Plan → con → Estrellas (1-5)
 Plan → puede ser → Entrenamiento o Nutrición
-Plan → tiene tipo → Grupal (sync) o Individual
 Persona → ve en → Calendario Unificado
 Persona → usa → Cronómetro Nativo
 ```
@@ -119,7 +114,7 @@ Persona → usa → Cronómetro Nativo
 
 ## 🏷️ Etiquetas Principales
 
-#coach360 #persona #marketplace #plan-entrenamiento #plan-nutricion #plan-grupal #plan-individual #monetizacion #flujo #funcionalidad #creador #consumidor
+#coach360 #persona #marketplace #plan-entrenamiento #plan-nutricion #monetizacion #flujo #funcionalidad #creador #consumidor
 
 ---
 
@@ -136,7 +131,7 @@ Persona → usa → Cronómetro Nativo
 
 ---
 
-*Última actualización: 2026-03-15*  
+*Última actualización: 2026-03-18*  
 *Versión: 2.0*  
 *Estado: Documentación actualizada - Modelo Marketplace*
 

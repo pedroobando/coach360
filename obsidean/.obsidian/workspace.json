@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a245565b50fd2f64",
+        "id": "03de33d0e5245645",
         "type": "tabs",
         "children": [
           {
-            "id": "fd988e2f9022e4f2",
+            "id": "d79f0c7309cd56e4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00-ÍNDICES/00-CONTEXTO-APLICACION.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "00-CONTEXTO-APLICACION"
             }
           }
         ]
@@ -179,33 +183,33 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "fd988e2f9022e4f2",
+  "active": "d79f0c7309cd56e4",
   "lastOpenFiles": [
-    "00-ÍNDICES/ÍNDICE - CoachRun.md",
+    "06-FLUJOS/Flujo 1 - Persona crea Plan.md",
+    "06-FLUJOS/Flujo 3 - Persona ejecuta Plan.md",
+    "06-FLUJOS/Flujo 4 - Persona revisa Semana.md",
+    "06-FLUJOS/Flujo 5 - Persona revisión Diaria.md",
     "00-ÍNDICES/ÍNDICE - Coach360.md",
-    "03-PLANES/Block-DB-Fields.md",
-    "02-ACTORES/Redes-Sociales.md",
-    "02-ACTORES/Persona-DB-Fields.md",
-    "02-ACTORES/Persona.md",
-    "02-ACTORES/Certificaciones-y-Especializaciones.md",
-    "01-FUNDAMENTOS/99 - Glosario.md",
-    "01-FUNDAMENTOS/02 - Modelo de Negocio.md",
+    "00-ÍNDICES/00-CONTEXTO-APLICACION.md",
     "03-PLANES/Estructura del Plan.md",
-    "01-FUNDAMENTOS/01 - Problema que Resuelve.md",
-    "01-FUNDAMENTOS/00 - Idea Principal y Concepto.md",
-    "02-ACTORES/CoachSocialNetworks.base",
-    "02-ACTORES/CoachSocialNetwork-DB-Fields.md",
-    "02-ACTORES/Atleta-DB-Fields.md",
-    "02-ACTORES/Coach-DB-Fields.md",
-    "02-ACTORES/Atletas.base",
-    "02-ACTORES/Atleta.md",
-    "03-PLANES/Tipos de Plan - Grupal vs Individual.md",
-    "03-PLANES/Disciplinas y Especialidades.md",
-    "03-PLANES/Clases de Plan - Nutrición.md",
+    "03-PLANES/Plan-DB-Fields.md",
     "03-PLANES/Clases de Plan - Entrenamiento.md",
-    "2024-03-12.md",
-    "Unidades de Medida.md",
-    "Modelo OnlyFans.md",
-    "Nutricionista.md"
+    "03-PLANES/Clases de Plan - Nutrición.md",
+    "03-PLANES/Disciplinas y Especialidades.md",
+    "03-PLANES/Unidades de Medida.md",
+    "01-FUNDAMENTOS/00 - Idea Principal y Concepto.md",
+    "01-FUNDAMENTOS/01 - Problema que Resuelve.md",
+    "01-FUNDAMENTOS/02 - Modelo de Negocio.md",
+    "01-FUNDAMENTOS/99 - Glosario.md",
+    "02-ACTORES/Persona.md",
+    "02-ACTORES/Persona-DB-Fields.md",
+    "02-ACTORES/Certificaciones-y-Especializaciones.md",
+    "02-ACTORES/Redes-Sociales.md",
+    "04-FUNCIONALIDADES/Calendario Unificado.md",
+    "04-FUNCIONALIDADES/Cronómetro Nativo.md",
+    "04-FUNCIONALIDADES/Sistema de Calificaciones.md",
+    "05-MONETIZACIÓN/Precios y Comisiones.md",
+    "05-MONETIZACIÓN/Planes Gratuitos vs Pagos.md",
+    "08-DATABASE/00-INDICE-Entidades.md"
   ]
 }

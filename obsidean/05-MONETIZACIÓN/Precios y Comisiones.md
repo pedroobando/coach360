@@ -1,5 +1,5 @@
 ---
-date: 2026-03-15
+date: 2026-03-18
 tags: [coach360, monetizacion, precios, comisiones, pagos, ingresos]
 fecha-creacion: 2026-03-15
 ---
@@ -14,10 +14,10 @@ fecha-creacion: 2026-03-15
 
 ### Rango de Precios
 
-Los coaches pueden fijar el precio de sus planes dentro de este rango:
+Los creadores pueden fijar el precio de sus planes dentro de este rango:
 
-| Precio | Tipo | Público Objetivo |
-|--------|------|------------------|
+| Precio | Nivel | Público Objetivo |
+|--------|-------|------------------|
 | **$4.99** | Mínimo | Accesible, volumen alto |
 | **$9.99** | Introductorio | Principiantes |
 | **$14.99** | Estándar | Mayoría de planes |
@@ -29,7 +29,7 @@ Los coaches pueden fijar el precio de sus planes dentro de este rango:
 
 - **Modelo:** Suscripción recurrente mensual
 - **Independiente:** De la duración del plan (2 semanas, 3 meses, etc.)
-- **Cobro:** Atleta paga al inicio de cada mes
+- **Cobro:** Comprador paga al inicio de cada mes
 - **Acceso:** Mientras pague, accede al plan activo
 
 ---
@@ -45,28 +45,28 @@ La app Coach360 retiene el 20% de cada suscripción como comisión.
 ```
 Ejemplo: Plan a $9.99/mes
 
-ATLETA PAGA: $9.99
+COMPRADOR PAGA: $9.99
         ↓
 ┌─────────────────────────────────────┐
 │  APP COACH360 (20%)                 │
 │  Retención: $2.00                   │
-│  • Mantenimiento plataforma         │
+│  • Mantenimiento plataforma          │
 │  • Procesamiento pagos              │
 │  • Soporte técnico                  │
 │  • Marketing                        │
 └─────────────────────────────────────┘
         ↓
 ┌─────────────────────────────────────┐
-│  COACH (80%)                        │
+│  CREADOR (80%)                      │
 │  Recibe: $7.99                      │
-│  • Transferencia bancaria mensual   │
+│  • Transferencia bancaria mensual    │
 └─────────────────────────────────────┘
 ```
 
 ### Ejemplos por Precio
 
-| Precio Plan | App (20%) | Coach (80%) |
-|-------------|-----------|-------------|
+| Precio Plan | App (20%) | Creador (80%) |
+|-------------|-----------|---------------|
 | $4.99 | $1.00 | $3.99 |
 | $9.99 | $2.00 | $7.99 |
 | $14.99 | $3.00 | $11.99 |
@@ -83,24 +83,24 @@ ATLETA PAGA: $9.99
 ```
 FLUJO SEGURO (Implementado):
 
-1. Atleta suscribe a plan
+1. Comprador suscribe a plan
         ↓
-2. Atleta paga a Coach360 (Stripe/PayPal)
+2. Comprador paga a Coach360 (Stripe/PayPal)
         ↓
 3. Coach360 retiene 20%
         ↓
-4. Coach360 acumula saldo del coach
+4. Coach360 acumula saldo del creador
         ↓
 5. Día 1 de mes siguiente:
    • Si saldo ≥ $50 → Transferencia bancaria
    • Si saldo < $50 → Acumula para siguiente mes
         ↓
-6. Coach recibe en cuenta bancaria
+6. Creador recibe en cuenta bancaria
 ```
 
 **Ventajas:**
-- ✅ Seguro para atletas (garantía de servicio)
-- ✅ Coach recibe pagos garantizados
+- ✅ Seguro para compradores (garantía de servicio)
+- ✅ Creador recibe pagos garantizados
 - ✅ Facilita reembolsos y disputas
 - ✅ Transparencia total
 
@@ -109,11 +109,11 @@ FLUJO SEGURO (Implementado):
 ```
 FLUJO DIRECTO (No recomendado):
 
-Atleta paga directo al Coach → Coach paga 20% a Coach360
+Comprador paga directo al Creador → Creador paga 20% a Coach360
 ```
 
 **Problemas:**
-- ❌ Riesgo de fraude para atleta
+- ❌ Riesgo de fraude para comprador
 - ❌ Difícil cobrar comisión
 - ❌ Sin protección al consumidor
 
@@ -121,7 +121,7 @@ Atleta paga directo al Coach → Coach paga 20% a Coach360
 
 ---
 
-## 🏦 Pagos al Coach
+## 🏦 Pagos al Creador
 
 ### Frecuencia
 
@@ -142,7 +142,7 @@ Atleta paga directo al Coach → Coach paga 20% a Coach360
 
 ### Configuración
 
-En [[Perfil y Verificación del Coach|onboarding del coach]]:
+En [[Perfil y Verificación del Coach|onboarding del creador]]:
 - Número de cuenta bancaria
 - Nombre del banco
 - Swift/BIC (para internacional)
@@ -175,42 +175,42 @@ La app muestra precios convertidos según ubicación:
 
 ## 📈 Escenarios de Ingresos
 
-### Coach Principiante
+### Creador Principiante
 
 **Escenario:**
 - Precio: $9.99
-- Atletas: 15
-- Planes: 3 grupales
+- Compradores: 15
+- Planes: 3 planes
 
 **Cálculo:**
 ```
-15 atletas × $9.99 × 80% = $119.88/mes
+15 compradores × $9.99 × 80% = $119.88/mes
 Ingreso anual: $1,438.56
 ```
 
-### Coach Establecido
+### Creador Establecido
 
 **Escenario:**
 - Precio: $19.99 (mix $9.99-$29.99)
-- Atletas: 50
-- Planes: 5 grupales + 10 individuales
+- Compradores: 50
+- Planes: 5 planes activos
 
 **Cálculo:**
 ```
-50 atletas × $19.99 avg × 80% = $799.60/mes
+50 compradores × $19.99 avg × 80% = $799.60/mes
 Ingreso anual: $9,595.20
 ```
 
-### Coach Elite
+### Creador Elite
 
 **Escenario:**
 - Precio: $39.99 (planes premium)
-- Atletas: 100
-- Planes: 2 grupales grandes + 30 individuales
+- Compradores: 100
+- Planes: 5 planes activos
 
 **Cálculo:**
 ```
-100 atletas × $39.99 × 80% = $3,199.20/mes
+100 compradores × $39.99 × 80% = $3,199.20/mes
 Ingreso anual: $38,390.40
 ```
 
@@ -218,19 +218,19 @@ Ingreso anual: $38,390.40
 
 ## 💡 Estrategias de Precios
 
-### Para Nuevos Coaches
+### Para Nuevos Creadores
 
 1. **Precio introductorio:** $4.99-$9.99
 2. **Objetivo:** Volumen y reviews
 3. **Estrategia:** Subir precio gradualmente
 
-### Para Coaches Establecidos
+### Para Creadores Establecidos
 
 1. **Diferenciación:** $14.99-$19.99
 2. **Justificación:** Experiencia y resultados
 3. **Paquetes:** Descuento por 3 meses
 
-### Para Coaches Elite
+### Para Creadores Elite
 
 1. **Premium:** $29.99-$49.99
 2. **Valor agregado:** Seguimiento diario, ajustes personalizados
@@ -251,15 +251,15 @@ Ingreso anual: $38,390.40
 Ver: [[Planes Gratuitos vs Pagos]]
 
 - Máximo 2 semanas
-- Máximo 30 atletas
-- Máximo 5 planes por coach
-- Sin ingresos para el coach
+- Máximo 30 compradores
+- Máximo 5 planes por creador
+- Sin ingresos para el creador
 
 ---
 
 ## 📋 Reportes de Ingresos
 
-### Para Coaches
+### Para Creadores
 
 **Dashboard financiero:**
 ```
@@ -270,8 +270,8 @@ Comisión app (20%): -$199.80
 Ingresos netos: $799.20
 
 Desglose por plan:
-• Plan Maratón: $599.40 (60 atletas)
-• Plan 10k: $199.80 (20 atletas)
+• Plan Maratón: $599.40 (60 compradores)
+• Plan 10k: $199.80 (20 compradores)
 
 Próximo pago: 01 Abril 2024
 Monto: $799.20
@@ -282,7 +282,7 @@ Monto: $799.20
 **Métricas globales:**
 - Total ingresos brutos
 - Total comisiones retenidas
-- Payouts a coaches
+- Payouts a creadores
 - Crecimiento mensual
 
 ---
@@ -296,5 +296,5 @@ Monto: $799.20
 ---
 
 *Fecha de creación: 2024-03-12*  
-*Última actualización: 2026-03-15*
+*Última actualización: 2026-03-18*
 *Tags: #coach360 #monetizacion #precios #comisiones #pagos #ingresos*
